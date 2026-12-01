@@ -132,7 +132,7 @@
     ],
     "codeRepository": "https://github.com/ScilifelabDataCentre/data.scilifelab.se",
     "dateCreated": "2022-03-25",
-    "dateModified": "2026-05-06",
+    "dateModified": "2026-12-01",
     "datePublished": "2022-09-28",
     "description": "Data.scilifelab.se (SciLifeLab Data Services Portal) is a resource created by SciLifeLab Data Centre, with funding from SciLifeLab, Knut & Alice Wallenberg Foundation, and the Swedish Foundation for Strategic Research (SSF). ",
     "downloadUrl": "https://github.com/ScilifelabDataCentre/data.scilifelab.se/archive/refs/tags/v1.6.23.tar.gz",
