@@ -19,12 +19,13 @@ authors:
   orcid: 0000-0002-0641-7953 
 - family-names: "Dulaud"
   given-names: "Paul"
-  orcid: 0000-0003-1373-5121
+  orcid: 0000-0002-7236-9355
 - family-names: "Hammaren"
   given-names: "Rickard"
   orcid: 0000-0001-9017-591X
 - family-names: "Kochari"
   given-names: "Arnold"
+  orcid: 0000-0003-1373-5121
 - family-names: "Lorenz"
   given-names: "Jan"
 - family-names: "Östberg"
@@ -32,5 +33,5 @@ authors:
 - family-names: "Kallberg"
   given-names: "Yvonne"
   orcid: 0000-0002-3977-9600
-title: "Swedish Data Platform"
+title: "SciLifeLab Data Services Portal"
 url: "https://github.com/ScilifelabDataCentre/data.scilifelab.se"
