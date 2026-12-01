@@ -10,6 +10,11 @@
       "groupName": "non-major dependencies",
       "description": "Group all non-major updates together and schedule them to run at 07:00 on every Tuesday.",
       "schedule": ["* 7 * * TUE"]
+    },
+    {
+      "matchManagers": ["npm"],
+      "description": "Match pnpm's default minimumReleaseAge. Otherwise pnpm will refuse to install the package in CI.",
+      "minimumReleaseAge": "1 day"
     }
   ]
 }
