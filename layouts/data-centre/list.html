@@ -1,0 +1,40 @@
+{{ define "header" }}
+{{ $key := .Params.key_section }}
+<section class="data-centre-key text-white py-5" id="key-section" aria-labelledby="key-heading">
+  <div class="container">
+    <h1 class="display-4 mb-4">{{ .Title }}</h1>
+    <h2 class="h3 mb-3" id="key-heading">{{ $key.heading }}{{ if $key.placeholder }} <span class="badge text-bg-warning align-middle fs-6" data-placeholder>Placeholder</span>{{ end }}</h2>
+    {{ range $key.paragraphs }}
+      <p class="lead">{{ . }}</p>
+    {{ end }}
+    <div class="d-flex flex-wrap gap-3 mt-4">
+      {{ range $key.buttons }}
+        {{ if .url }}
+          <a class="btn btn-outline-light btn-lg" href="{{ .url }}">{{ .label }}</a>
+        {{ else }}
+          <span class="d-inline-block" title="The target is not decided yet">
+            <button type="button" class="btn btn-outline-light btn-lg" disabled>{{ .label }}</button>
+          </span>
+        {{ end }}
+        {{ if .placeholder }}<span class="badge text-bg-warning align-self-center" data-placeholder>Placeholder</span>{{ end }}
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
+
+{{ define "main" }}
+{{ .Content }}
+{{ with .Params.key_services }}
+<section class="data-centre-empty my-5 p-4 text-center" id="key-services" aria-labelledby="key-services-heading">
+  <h2 id="key-services-heading">{{ .heading }}</h2>
+  <p class="mb-0">{{ .note }}</p>
+</section>
+{{ end }}
+{{ with .Params.operational_areas }}
+<section class="data-centre-empty my-5 p-4 text-center" id="operational-areas" aria-labelledby="operational-areas-heading">
+  <h2 id="operational-areas-heading">{{ .heading }}</h2>
+  <p class="mb-0">{{ .note }}</p>
+</section>
+{{ end }}
+{{ end }}
