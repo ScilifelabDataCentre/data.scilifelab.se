@@ -48,10 +48,10 @@
               <h4 class="fw-bold">{{ $service.name }}</h4>
               <p class="mb-0">{{ $service.description }}</p>
             </div>
-            <div class="col-md-6 order-3">
-              <div class="d-grid gap-2">
-                <a class="btn btn-light fw-bold" href="{{ $service.url }}">Go to service</a>
-                {{ with $service.support_impact }}<a class="btn {{ if $teal }}btn-outline-light{{ else }}btn-outline-dark{{ end }}" href="{{ . }}"><i class="bi bi-bar-chart-line-fill"></i> Impact dashboard</a>{{ end }}
+            <div class="col-md-6 offset-md-6 order-3">
+              <div class="d-grid d-md-flex gap-2">
+                <a class="btn btn-sm btn-light fw-bold text-nowrap flex-md-fill" href="{{ $service.url }}">Service</a>
+                {{ with $service.support_impact }}<a class="btn btn-sm text-nowrap flex-md-fill {{ if $teal }}btn-outline-light{{ else }}btn-outline-dark{{ end }}" href="{{ . }}"><i class="bi bi-bar-chart-line-fill"></i> Impact dashboard</a>{{ end }}
               </div>
             </div>
           </div>
