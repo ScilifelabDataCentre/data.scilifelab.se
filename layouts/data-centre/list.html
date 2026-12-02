@@ -24,16 +24,17 @@
       <a href="{{ .all_services.url }}">{{ .all_services.label }} <i class="bi bi-arrow-right-square-fill"></i></a>
     </div>
   </div>
-  <div class="row row-cols-1 row-cols-lg-2 g-4">
-    {{ range .services }}
-      {{ $name := . }}
+  <div class="row row-cols-1 row-cols-lg-2 gx-4 gy-0 gy-lg-4">
+    {{ $last := sub (len .services) 1 }}
+    {{ range $i, $name := .services }}
       {{ $service := "" }}
       {{ range hugo.Data.services }}{{ if eq .name $name }}{{ $service = . }}{{ end }}{{ end }}
       {{ if not $service }}{{ errorf "data-centre: key service %q not found in data/services.json" $name }}{{ end }}
-      <div class="col">
-        <div class="row g-3">
-          <div class="col-md-6 order-2 order-md-1 align-self-md-end">
-            <img class="img-fluid w-100 rounded{{ if $service.thumbnail_border }} border{{ end }}" src="{{ $service.thumbnail }}" alt="{{ $service.name }}" loading="lazy">
+      <div class="col d-flex flex-column">
+        <div class="d-flex flex-grow-1">
+        <div class="row g-2 g-md-3 w-100">
+          <div class="col-md-6 order-2 order-md-1">
+            <img class="w-100 h-100 bg-white border rounded" style="object-fit: contain;" src="{{ $service.thumbnail }}" alt="{{ $service.name }}" loading="lazy">
           </div>
           <div class="col-md-6 order-1 order-md-2 d-flex flex-column">
             <h3 class="h5 fw-bold">{{ $service.name }}</h3>
@@ -42,6 +43,8 @@
           </div>
           <div class="col-12 order-3 d-grid d-md-none gap-2">{{ partial "key_service_buttons.html" $service }}</div>
         </div>
+        </div>
+        {{ if lt $i $last }}<hr class="d-lg-none my-4">{{ end }}
       </div>
     {{ end }}
   </div>
