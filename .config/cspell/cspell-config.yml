@@ -107,7 +107,7 @@ ignorePaths:
   - "**/package.json"
   - "**/package-lock.json"
   - "**/pnpm-lock.yaml"
-  - "**'/codemeta.json"
+  - "**/codemeta.json"
   - "**/*.svg"
 
   # Custom dictionary sources are maintained separately.
