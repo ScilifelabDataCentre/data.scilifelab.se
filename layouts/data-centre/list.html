@@ -24,9 +24,8 @@
       <a href="{{ .all_services.url }}">{{ .all_services.label }} <i class="bi bi-arrow-right-square-fill"></i></a>
     </div>
   </div>
-  <div class="row row-cols-1 row-cols-lg-2 gx-4 gy-0 gy-lg-4">
-    {{ $last := sub (len .services) 1 }}
-    {{ range $i, $name := .services }}
+  <div class="row row-cols-1 row-cols-lg-2 gx-4 gy-5 gy-lg-4">
+    {{ range $name := .services }}
       {{ $service := "" }}
       {{ range hugo.Data.services }}{{ if eq .name $name }}{{ $service = . }}{{ end }}{{ end }}
       {{ if not $service }}{{ errorf "data-centre: key service %q not found in data/services.json" $name }}{{ end }}
@@ -44,7 +43,6 @@
           <div class="col-12 order-3 d-grid d-md-none gap-2">{{ partial "key_service_buttons.html" $service }}</div>
         </div>
         </div>
-        {{ if lt $i $last }}<hr class="d-lg-none my-4">{{ end }}
       </div>
     {{ end }}
   </div>
