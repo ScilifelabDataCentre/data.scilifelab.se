@@ -25,5 +25,24 @@ key_services:
     - SciLifeLab RDM Guidelines
 operational_areas:
   heading: Operational areas
-  note: Placeholder. The operational areas are added in a later change.
+  note: Johan Rung is the head of SciLifeLab Data Centre.
+  areas:
+    - name: Data Science and AI
+      description: Focuses on services and activities related to acquisition or collation of scientific data. Also involves the adoption of Artificial Intelligence.
+      head: Javier Herrero
+    - name: Research Data Management (RDM)
+      description: Focuses on services and activities related to managing data, and ensuring that it is as open and FAIR (Findable, Accessible, Interoperable, and Reusable).
+      head: Hanna Kultima
+    - name: IT Systems and Infrastructure
+      description: Ensures that systems related to data storage and computational analyses are sufficient to meet the needs of the community.
+      head: Jonas Svensson
+    - name: Data Centre Office
+      description: Coordinates the administrative efforts of SciLifeLab Data Centre.
+      head: Rolf Springfeldt
+    - name: Compliance, Governance, and ELSI
+      description: Ensuring legal and ethical compliance related to the activities of SciLifeLab Data Centre.
+      head: Cecilia Martinsson-Björkdahl
+    - name: Health Data Infrastructure
+      description: Handles technical infrastructure related to the handling of health data specifically.
+      head: Päivi Östling
 ---

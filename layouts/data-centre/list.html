@@ -1,7 +1,7 @@
 {{/* cspell:ignore errorf */}}
 {{ define "main" }}
 {{ $key := .Params.key_section }}
-<section class="my-5" id="key-section" aria-labelledby="key-heading">
+<section class="mt-4 mb-5 pb-2" id="key-section" aria-labelledby="key-heading">
   <h2 id="key-heading" class="mb-3">{{ $key.heading }}</h2>
   {{ range $key.paragraphs }}
     <p>{{ . }}</p>
@@ -15,7 +15,7 @@
 
 {{ .Content }}
 {{ with .Params.key_services }}
-<section class="my-5" id="key-services" aria-labelledby="key-services-heading">
+<section class="my-5 py-2" id="key-services" aria-labelledby="key-services-heading">
   <div class="row mb-2">
     <div class="col">
       <h2 id="key-services-heading">{{ .heading }}</h2>
@@ -49,9 +49,18 @@
 </section>
 {{ end }}
 {{ with .Params.operational_areas }}
-<section class="data-centre-empty my-5 p-4 text-center" id="operational-areas" aria-labelledby="operational-areas-heading">
-  <h2 id="operational-areas-heading">{{ .heading }}</h2>
-  <p class="mb-0">{{ .note }}</p>
+<section class="my-5 py-2" id="operational-areas" aria-labelledby="operational-areas-heading">
+  <h2 id="operational-areas-heading" class="mb-2">{{ .heading }}</h2>
+  <p class="mb-4">{{ .note }}</p>
+  <div class="row row-cols-1 row-cols-lg-3 gx-4 gy-5">
+    {{ range .areas }}
+      <div class="col data-centre-area">
+        <h3 class="h5 fw-bold">{{ .name }}</h3>
+        <p class="small mb-2">{{ .description }}</p>
+        <p class="small mb-0">Head: {{ .head }}</p>
+      </div>
+    {{ end }}
+  </div>
 </section>
 {{ end }}
 {{ end }}
