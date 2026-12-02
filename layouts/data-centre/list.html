@@ -30,7 +30,8 @@
   <h2 id="key-services-heading" class="mb-4">{{ .heading }}</h2>
   {{ $all := .all_services }}
   {{ range .categories }}
-  <div class="key-category key-category-{{ .style }} px-3 px-lg-4 py-4 mb-4">
+  {{ $teal := eq .style "teal" }}
+  <div class="{{ if $teal }}dc-box{{ end }} px-3 px-lg-4 py-4 mb-4"{{ if not $teal }} style="background-color: #a7c947;"{{ end }}>
     <h3 class="mb-4">{{ .title }}</h3>
     <div class="row g-4">
       {{ range .services }}
@@ -40,14 +41,14 @@
         {{ if not $service }}{{ errorf "data-centre: key service %q not found in data/services.json" $name }}{{ end }}
         <div class="col-12 col-lg-6">
           <div class="row g-3 h-100">
-            <div class="col-sm-5">
-              <img class="img-fluid w-100 rounded" src="{{ $service.thumbnail }}" alt="Logo of {{ $service.name }}" loading="lazy">
+            <div class="col-md-6">
+              <img class="img-fluid w-100 rounded" src="{{ $service.thumbnail }}" alt="{{ $service.name }}" loading="lazy">
               <div class="d-grid gap-2 mt-3">
                 <a class="btn btn-light fw-bold" href="{{ $service.url }}">Go to service</a>
-                {{ with $service.support_impact }}<a class="btn btn-outline-dark key-impact-btn" href="{{ . }}"><i class="bi bi-bar-chart-line-fill"></i> Impact dashboard</a>{{ end }}
+                {{ with $service.support_impact }}<a class="btn {{ if $teal }}btn-outline-light{{ else }}btn-outline-dark{{ end }}" href="{{ . }}"><i class="bi bi-bar-chart-line-fill"></i> Impact dashboard</a>{{ end }}
               </div>
             </div>
-            <div class="col-sm-7">
+            <div class="col-md-6">
               <h4 class="fw-bold">{{ $service.name }}</h4>
               <p class="mb-0">{{ $service.description }}</p>
             </div>
@@ -58,7 +59,7 @@
   </div>
   {{ end }}
   <div class="text-center">
-    <a class="btn btn-lg text-white key-all-btn" href="{{ $all.url }}">{{ $all.label }}</a>
+    <a class="btn btn-aqua btn-lg" href="{{ $all.url }}">{{ $all.label }}</a>
   </div>
 </section>
 {{ end }}

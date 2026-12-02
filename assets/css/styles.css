@@ -565,31 +565,3 @@ a.back-to-top.btn:active {
   border: 2px dashed #a6a6a6;
   border-radius: 0.5rem;
 }
-
-.key-category-teal {
-  background-color: #045c64;
-  color: #fff;
-}
-
-.key-category-green {
-  background-color: #a7c947;
-  color: #000;
-}
-
-.key-category-teal .key-impact-btn {
-  color: #fff;
-  border-color: #fff;
-}
-
-.key-category-teal .key-impact-btn:hover {
-  background-color: #fff;
-  color: #045c64;
-}
-
-.key-all-btn {
-  background-color: #045c64;
-}
-
-.key-all-btn:hover {
-  background-color: #034249;
-}
