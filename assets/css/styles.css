@@ -557,10 +557,6 @@ a.back-to-top.btn:active {
   stroke-width: 1;
 }
 
-.data-centre-key {
-  background-color: #491f53;
-}
-
 .data-centre-empty {
   border: 2px dashed #a6a6a6;
   border-radius: 0.5rem;

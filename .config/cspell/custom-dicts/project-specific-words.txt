@@ -28,6 +28,7 @@ Dockerfiles
 elesclomol
 Ensembl
 epigenomic
+errorf
 eukarya
 exome
 figshare
