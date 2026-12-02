@@ -49,9 +49,18 @@
 </section>
 {{ end }}
 {{ with .Params.operational_areas }}
-<section class="data-centre-empty my-5 p-4 text-center" id="operational-areas" aria-labelledby="operational-areas-heading">
-  <h2 id="operational-areas-heading">{{ .heading }}</h2>
-  <p class="mb-0">{{ .note }}</p>
+<section class="my-5" id="operational-areas" aria-labelledby="operational-areas-heading">
+  <h2 id="operational-areas-heading" class="mb-2">{{ .heading }}</h2>
+  <p class="mb-4">{{ .note }}</p>
+  <div class="row row-cols-1 row-cols-lg-3 gx-4 gy-4">
+    {{ range .areas }}
+      <div class="col data-centre-area">
+        <h3 class="h5 fw-bold">{{ .name }}</h3>
+        <p class="small mb-2">{{ .description }}</p>
+        <p class="small mb-0">Head: {{ .head }}</p>
+      </div>
+    {{ end }}
+  </div>
 </section>
 {{ end }}
 {{ end }}

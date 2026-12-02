@@ -18,5 +18,5 @@ for s in \
   "Handles technical infrastructure related to the handling of health data specifically."
 do check "$s"; done
 if grep -q "Placeholder" "$page"; then echo "placeholder still present"; fail=1; fi
-[ "$(grep -o 'class="data-centre-area' "$page" | wc -l)" -eq 6 ] || { echo "expected 6 areas"; fail=1; }
+[ "$(grep -o 'data-centre-area">' "$page" | wc -l)" -eq 6 ] || { echo "expected 6 areas"; fail=1; }
 exit $fail

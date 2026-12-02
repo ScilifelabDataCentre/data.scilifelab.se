@@ -556,8 +556,3 @@ a.back-to-top.btn:active {
   stroke: #3f3f3f;
   stroke-width: 1;
 }
-
-.data-centre-empty {
-  border: 2px dashed #a6a6a6;
-  border-radius: 0.5rem;
-}
