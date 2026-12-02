@@ -1,8 +1,8 @@
-# ![SciLifeLab Data Platform website](static/img/logos/sll_dp_outline.svg)
+# ![SciLifeLab Data Services Portal](static/img/logos/sll_dp_outline.svg)
 
-# SciLifeLab Data Platform website
+# SciLifeLab Data Services Portal
 
-This is the source code for the SciLifeLab Data Platform website:
+This is the source code for the SciLifeLab Data Services Portal:
 [https://data.scilifelab.se/](https://data.scilifelab.se/).
 
 - [Introduction](#introduction)
@@ -30,7 +30,7 @@ Click on 'Cite this repository' near the top right of this repository to see how
 ## Development and contributions
 
 All website content is written in [Markdown](https://guides.github.com/features/mastering-markdown/), YAML, or JSON which are all beginner-friendly formats so it should be relatively easy to contribute.
-Please visit the [CONTRIBUTING page](https://github.com/ScilifelabDataCentre/data.scilifelab.se/blob/develop/CONTRIBUTING.md) for general guidelines and specific instructions on how to contribute to different sections of the Platform.
+Please visit the [CONTRIBUTING page](https://github.com/ScilifelabDataCentre/data.scilifelab.se/blob/develop/CONTRIBUTING.md) for general guidelines and specific instructions on how to contribute to different sections of the site.
 
 ### Step 1: Access the code
 

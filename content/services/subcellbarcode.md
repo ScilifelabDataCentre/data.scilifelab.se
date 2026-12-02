@@ -21,7 +21,7 @@ The cellular organisation of proteins has, until recently, been largely unexplor
   <figcaption class="figure-caption">Overview of latest SubCellBarCode methodology, including approximate timings.</figcaption>
 </figure>
 
-This section of the SciLifeLab Data Platform has been developed in collaboration with the team working on the SubCellBarCode project. All of the resources produced by the project will be collated here, with the aim of facilitating work on protein subcellular localisation. The page will be continuously updated with the latest outputs from SubCellBarCode and will provide information on how to get support.
+This information was curated in collaboration with the team working on the SubCellBarCode project. All of the resources produced by the project will be collated here, with the aim of facilitating work on protein subcellular localisation. The page will be continuously updated with the latest outputs from SubCellBarCode and will provide information on how to get support.
 
 ## SubCellBarCode web portal
 
