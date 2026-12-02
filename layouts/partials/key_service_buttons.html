@@ -1,0 +1,4 @@
+{{/* Buttons of a key service on /data-centre. Context: dict "service" <service> "teal" <bool> */}}
+{{ $outline := cond .teal "btn-outline-light" "btn-outline-dark" }}
+<a class="btn btn-sm btn-light fw-bold text-nowrap flex-md-fill" href="{{ .service.url }}">Service</a>
+{{ with .service.support_impact }}<a class="btn btn-sm text-nowrap flex-md-fill {{ $outline }}" href="{{ . }}"><i class="bi bi-bar-chart-line-fill"></i> Impact dashboard</a>{{ end }}

@@ -42,18 +42,14 @@
         <div class="col-12 col-lg-6">
           <div class="row g-3">
             <div class="col-md-6 order-2 order-md-1">
-              <img class="img-fluid w-100 rounded" src="{{ $service.thumbnail }}" alt="{{ $service.name }}" loading="lazy">
+              <img class="w-100 h-100 object-fit-cover rounded" src="{{ $service.thumbnail }}" alt="{{ $service.name }}" loading="lazy">
             </div>
-            <div class="col-md-6 order-1 order-md-2">
+            <div class="col-md-6 order-1 order-md-2 d-flex flex-column">
               <h4 class="fw-bold">{{ $service.name }}</h4>
-              <p class="mb-0">{{ $service.description }}</p>
+              <p class="mb-3">{{ $service.description }}</p>
+              <div class="d-none d-md-flex gap-2 mt-auto">{{ partial "key_service_buttons.html" (dict "service" $service "teal" $teal) }}</div>
             </div>
-            <div class="col-md-6 offset-md-6 order-3">
-              <div class="d-grid d-md-flex gap-2">
-                <a class="btn btn-sm btn-light fw-bold text-nowrap flex-md-fill" href="{{ $service.url }}">Service</a>
-                {{ with $service.support_impact }}<a class="btn btn-sm text-nowrap flex-md-fill {{ if $teal }}btn-outline-light{{ else }}btn-outline-dark{{ end }}" href="{{ . }}"><i class="bi bi-bar-chart-line-fill"></i> Impact dashboard</a>{{ end }}
-              </div>
-            </div>
+            <div class="col-12 order-3 d-grid d-md-none gap-2">{{ partial "key_service_buttons.html" (dict "service" $service "teal" $teal) }}</div>
           </div>
         </div>
       {{ end }}
