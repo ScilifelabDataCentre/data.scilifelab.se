@@ -1,3 +1,4 @@
+{{/* cspell:ignore errorf */}}
 {{ define "main" }}
 {{ $key := .Params.key_section }}
 <section class="my-5" id="key-section" aria-labelledby="key-heading">
@@ -7,7 +8,7 @@
   {{ end }}
   <div class="d-flex flex-wrap gap-3 mt-4">
     {{ range $key.buttons }}
-      <a class="btn btn-aqua btn-lg" href="{{ .url }}">{{ .label }}</a>
+      <a class="btn btn-aqua" href="{{ .url }}">{{ .label }}</a>
     {{ end }}
   </div>
 </section>
@@ -15,30 +16,38 @@
 {{ .Content }}
 {{ with .Params.key_services }}
 <section class="my-5" id="key-services" aria-labelledby="key-services-heading">
-  <h2 id="key-services-heading" class="mb-4">{{ .heading }}</h2>
-  <div class="row g-4 mb-4">
+  <div class="row mb-2">
+    <div class="col">
+      <h2 id="key-services-heading">{{ .heading }}</h2>
+    </div>
+    <div class="col mt-2 fs-6 text-end">
+      <a href="{{ .all_services.url }}">{{ .all_services.label }} <i class="bi bi-arrow-right-square-fill"></i></a>
+    </div>
+  </div>
+  <div class="row row-cols-1 row-cols-lg-2 g-3">
     {{ range .services }}
       {{ $name := . }}
       {{ $service := "" }}
       {{ range hugo.Data.services }}{{ if eq .name $name }}{{ $service = . }}{{ end }}{{ end }}
       {{ if not $service }}{{ errorf "data-centre: key service %q not found in data/services.json" $name }}{{ end }}
-      <div class="col-12 col-lg-6">
-        <div class="row g-3">
-          <div class="col-md-6 order-2 order-md-1">
-            <img class="w-100 h-100 object-fit-cover rounded" src="{{ $service.thumbnail }}" alt="{{ $service.name }}" loading="lazy">
+      <div class="col">
+        <div class="card-teal-25 d-flex flex-column">
+          <div {{ if $service.thumbnail_border }}class="px-1 pt-1" {{ end }}>
+            <img class="img-fluid w-100" src="{{ $service.thumbnail }}" alt="{{ $service.name }}" loading="lazy">
           </div>
-          <div class="col-md-6 order-1 order-md-2 d-flex flex-column">
-            <h3 class="h4 fw-bold">{{ $service.name }}</h3>
-            <p class="mb-3">{{ $service.description }}</p>
-            <div class="d-none d-md-flex gap-2 mt-auto">{{ partial "key_service_buttons.html" $service }}</div>
+          <div class="p-2 card-teal-title">
+            <h3 class="h5"><a href="{{ $service.url }}">{{ $service.name }}</a></h3>
           </div>
-          <div class="col-12 order-3 d-grid d-md-none gap-2">{{ partial "key_service_buttons.html" $service }}</div>
+          <div class="p-2 d-flex flex-column flex-grow-1">
+            <p>{{ $service.description }}</p>
+            <div class="d-flex flex-wrap gap-2 mt-auto">
+              <a class="btn btn-sm btn-aqua fw-bold" href="{{ $service.url }}">Go to service</a>
+              {{ with $service.support_impact }}<a class="btn btn-sm btn-outline-dark" href="{{ . }}"><i class="bi bi-bar-chart-line-fill"></i> Impact dashboard</a>{{ end }}
+            </div>
+          </div>
         </div>
       </div>
     {{ end }}
-  </div>
-  <div class="text-end">
-    <a href="{{ .all_services.url }}">{{ .all_services.label }} <i class="bi bi-arrow-right-square-fill"></i></a>
   </div>
 </section>
 {{ end }}
