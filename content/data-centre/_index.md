@@ -21,7 +21,20 @@ key_section:
       placeholder: true
 key_services:
   heading: Key services
-  note: Placeholder. The key services are added in a later change.
+  all_services:
+    label: All services
+    url: /data-centre/services/
+  categories:
+    - title: Data Sharing and Model Serving
+      style: teal
+      services:
+        - SciLifeLab Data Repository
+        - SciLifeLab Serve
+        - Swedish Pathogens Portal
+    - title: Data Management and Best Practice Guidelines
+      style: green
+      services:
+        - SciLifeLab RDM Guidelines
 operational_areas:
   heading: Operational areas
   note: Placeholder. The operational areas are added in a later change.
