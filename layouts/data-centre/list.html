@@ -1,7 +1,7 @@
 {{/* cspell:ignore errorf */}}
 {{ define "main" }}
 {{ $key := .Params.key_section }}
-<section class="my-5 py-2" id="key-section" aria-labelledby="key-heading">
+<section class="mt-4 mb-5 pb-2" id="key-section" aria-labelledby="key-heading">
   <h2 id="key-heading" class="mb-3">{{ $key.heading }}</h2>
   {{ range $key.paragraphs }}
     <p>{{ . }}</p>
