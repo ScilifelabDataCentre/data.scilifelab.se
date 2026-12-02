@@ -24,27 +24,23 @@
       <a href="{{ .all_services.url }}">{{ .all_services.label }} <i class="bi bi-arrow-right-square-fill"></i></a>
     </div>
   </div>
-  <div class="row row-cols-1 row-cols-lg-2 g-3">
+  <div class="row row-cols-1 row-cols-lg-2 g-4">
     {{ range .services }}
       {{ $name := . }}
       {{ $service := "" }}
       {{ range hugo.Data.services }}{{ if eq .name $name }}{{ $service = . }}{{ end }}{{ end }}
       {{ if not $service }}{{ errorf "data-centre: key service %q not found in data/services.json" $name }}{{ end }}
       <div class="col">
-        <div class="card-teal-25 d-flex flex-column">
-          <div {{ if $service.thumbnail_border }}class="px-1 pt-1" {{ end }}>
-            <img class="img-fluid w-100" src="{{ $service.thumbnail }}" alt="{{ $service.name }}" loading="lazy">
+        <div class="row g-3">
+          <div class="col-md-6 order-2 order-md-1 align-self-md-end">
+            <img class="img-fluid w-100 rounded{{ if $service.thumbnail_border }} border{{ end }}" src="{{ $service.thumbnail }}" alt="{{ $service.name }}" loading="lazy">
           </div>
-          <div class="p-2 card-teal-title">
-            <h3 class="h5"><a href="{{ $service.url }}">{{ $service.name }}</a></h3>
+          <div class="col-md-6 order-1 order-md-2 d-flex flex-column">
+            <h3 class="h5 fw-bold">{{ $service.name }}</h3>
+            <p class="small mb-2">{{ $service.description }}</p>
+            <div class="d-none d-md-flex gap-2 mt-auto">{{ partial "key_service_buttons.html" $service }}</div>
           </div>
-          <div class="p-2 d-flex flex-column flex-grow-1">
-            <p>{{ $service.description }}</p>
-            <div class="d-flex flex-wrap gap-2 mt-auto">
-              <a class="btn btn-sm btn-aqua fw-bold" href="{{ $service.url }}">Go to service</a>
-              {{ with $service.support_impact }}<a class="btn btn-sm btn-outline-dark" href="{{ . }}"><i class="bi bi-bar-chart-line-fill"></i> Impact dashboard</a>{{ end }}
-            </div>
-          </div>
+          <div class="col-12 order-3 d-grid d-md-none gap-2">{{ partial "key_service_buttons.html" $service }}</div>
         </div>
       </div>
     {{ end }}
