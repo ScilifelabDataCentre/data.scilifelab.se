@@ -1,4 +1,4 @@
-# ![SciLifeLab Data Services Portal](static/img/logos/sll_dp_outline.svg)
+# ![SciLifeLab Data Services Portal](static/img/logos/data_services_logo.svg)
 
 # SciLifeLab Data Services Portal
 
