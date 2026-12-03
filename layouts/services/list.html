@@ -6,13 +6,7 @@
 
 {{ $stype := slice }}
 {{ $smain := slice }}
-{{/* Sort by optional "weight" (lower = earlier), then alphabetically by name.
-     Services without a weight go after all weighted ones. */}}
-{{ $sorted := slice }}
-{{ range $services }}
-  {{ $key := printf "%05d-%s" (int (default 99999 .weight)) (lower .name) }}
-  {{ $sorted = $sorted | append (merge . (dict "sort_key" $key)) }}
-{{ end }}
+{{ $sorted := partial "sorted_services.html" . }}
 {{ range $sorted }}
       {{ $stype = $stype | append .type }}
       {{ $smain = $smain | append .owner }}
@@ -53,7 +47,7 @@
   </div>
   <div class="col-lg">
     <div class="row g-2">
-      {{ range sort $sorted "sort_key" }}
+      {{ range $sorted }}
       <div class="col-md-6 col-lg-4 services"
       data-stype='{{ delimit (apply .type "urlize" ".") ":" }}'
       data-smain='{{ delimit (apply .owner "urlize" ".") ":" }}'

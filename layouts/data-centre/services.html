@@ -2,15 +2,11 @@
 
 {{ .Content }}
 
-{{/* Data Centre services: those maintained by SciLifeLab Data Centre. Each has a dc_category in data/services.json. */}}
+{{/* Data Centre services: those owned by SciLifeLab Data Centre. Each has a dc_category in data/services.json. */}}
 {{ $services := slice }}
-{{ range hugo.Data.services }}
-  {{ if strings.Contains .maintained_by "SciLifeLab Data Centre" }}
-    {{ $key := printf "%05d-%s" (int (default 99999 .weight)) (lower .name) }}
-    {{ $services = $services | append (merge . (dict "sort_key" $key)) }}
-  {{ end }}
+{{ range partial "sorted_services.html" . }}
+  {{ if in .owner "SciLifeLab Data Centre" }}{{ $services = $services | append . }}{{ end }}
 {{ end }}
-{{ $services = sort $services "sort_key" }}
 
 {{ range slice "Scientific data services" "Enterprise IT services" "Operational support" }}
 {{ $category := . }}
@@ -18,10 +14,10 @@
   <h3 id="{{ $category | urlize }}">{{ $category }}</h3>
   <ul class="list-group list-group-flush">
     {{ range where $services "dc_category" $category }}
-    <li class="dc-service list-group-item px-0">
+    <li class="list-group-item px-0">
       <div class="d-flex justify-content-between align-items-start gap-2">
         <h4 class="h6 mb-1"><a href="{{ .url }}">{{ .name }}</a></h4>
-        {{ with .support_impact }}<a class="flex-shrink-0 text-nowrap" href="{{ . }}"><i class="bi bi-bar-chart-line-fill"></i> Impact</a>{{ end }}
+        {{ $name := .name }}{{ with .support_impact }}<a class="flex-shrink-0 text-nowrap" href="{{ . }}"><i class="bi bi-bar-chart-line-fill"></i> Impact<span class="visually-hidden">: {{ $name }}</span></a>{{ end }}
       </div>
       <p class="mb-0">{{ .description }}</p>
     </li>

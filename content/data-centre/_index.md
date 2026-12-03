@@ -15,6 +15,7 @@ key_section:
       url: https://www.scilifelab.se/contact/data-centre/
 key_services:
   heading: Key services
+  note: Here are four key services from SciLifeLab Data Centre. Click on the link above to view all services.
   all_services:
     label: See all services
     url: /data-centre/services/
@@ -25,7 +26,7 @@ key_services:
     - SciLifeLab RDM Guidelines
 operational_areas:
   heading: Operational areas
-  note: Johan Rung is the head of SciLifeLab Data Centre.
+  note: Data Centre has 6 operational areas, each spearheaded by a member of its management group. Johan Rung is the Head of Data Centre, Hanna Kultima is the Vice Head.
   areas:
     - name: Data Science and AI
       description: Focuses on services and activities related to acquisition or collation of scientific data. Also involves the adoption of Artificial Intelligence.
