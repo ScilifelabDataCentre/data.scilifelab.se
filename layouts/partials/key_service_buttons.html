@@ -1,3 +1,4 @@
 {{/* Buttons of a key service on /data-centre. Context: a service from data/services.json */}}
-<a class="btn btn-sm btn-aqua fw-bold text-nowrap" href="{{ .url }}">Go to service</a>
-{{ with .support_impact }}<a class="btn btn-sm btn-outline-dark text-nowrap" href="{{ . }}"><i class="bi bi-bar-chart-line-fill"></i> Impact dashboard</a>{{ end }}
+{{ $name := .name }}
+<a class="btn btn-sm btn-aqua fw-bold text-nowrap" href="{{ .url }}">Go to service<span class="visually-hidden">: {{ $name }}</span></a>
+{{ with .support_impact }}<a class="btn btn-sm btn-outline-dark text-nowrap" href="{{ . }}"><i class="bi bi-bar-chart-line-fill"></i> Impact dashboard<span class="visually-hidden">: {{ $name }}</span></a>{{ end }}

@@ -9,7 +9,7 @@
       </div>
     </div>
   </header>
-{{ else if not .Params.hide_banner }}
+{{ else }}
   {{ $banner_page := . }}
   {{ if eq .Section "news" }}
       {{ $banner_page = .Site.GetPage "section" "news" }}

@@ -26,7 +26,6 @@ Burgarella
 Burki
 Buzzao
 Cavelier
-Cecilia
 Dahmane
 Díez
 Dulaud
@@ -36,17 +35,12 @@ Golnaz
 Götherström
 Hammarén
 Hamsaiyni
-Hanna
 Hedestam
-Herrero
 Ineke
 Jahurul
 Jamy
 Jareborg
-Javier
 Jayasankar
-Johan
-Jonas
 Kaimal
 Kallberg
 Kierczak
@@ -61,7 +55,6 @@ Lehtiö
 Luay
 Luijten
 Mahwash
-Martinsson
 Mirabello
 Mirazimi
 Mohanakrishnan
@@ -76,9 +69,7 @@ Pozzati
 Pradeepa
 Pushparaj
 Päivi
-Rolf
 Rozbeh
-Rung
 Sakmar
 Salignon
 Schlebusch
@@ -88,7 +79,6 @@ Sonnhammer
 Spjuth
 Springfeldt
 Suné
-Svensson
 Tanmoy
 Tewatia
 Ujjwal
@@ -102,4 +92,3 @@ Walpot
 Wolmar
 Zivcec
 Öjefors
-Östling

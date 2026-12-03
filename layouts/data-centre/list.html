@@ -1,24 +1,23 @@
 {{/* cspell:ignore errorf */}}
 {{ define "main" }}
-{{ $key := .Params.key_section }}
-<section class="mt-4 mb-5 pb-2" id="key-section" aria-labelledby="key-heading">
-  <h2 id="key-heading" class="mb-3">{{ $key.heading }}</h2>
-  {{ range $key.paragraphs }}
+{{ with .Params.key_section }}
+<section class="mt-4 mb-5 pb-2" id="key-section" aria-labelledby="key-section-heading">
+  <h3 id="key-section-heading" class="h2 mb-3">{{ .heading }}</h3>
+  {{ range .paragraphs }}
     <p>{{ . }}</p>
   {{ end }}
   <div class="d-flex flex-wrap gap-3 mt-4">
-    {{ range $key.buttons }}
+    {{ range .buttons }}
       <a class="btn btn-aqua" href="{{ .url }}">{{ .label }}</a>
     {{ end }}
   </div>
 </section>
-
-{{ .Content }}
+{{ end }}
 {{ with .Params.key_services }}
 <section class="my-5 py-2" id="key-services" aria-labelledby="key-services-heading">
   <div class="row mb-2">
     <div class="col">
-      <h2 id="key-services-heading">{{ .heading }}</h2>
+      <h3 id="key-services-heading" class="h2">{{ .heading }}</h3>
     </div>
     <div class="col mt-2 fs-6 text-end">
       <a href="{{ .all_services.url }}">{{ .all_services.label }} <i class="bi bi-arrow-right-square-fill"></i></a>
@@ -29,19 +28,17 @@
       {{ $service := "" }}
       {{ range hugo.Data.services }}{{ if eq .name $name }}{{ $service = . }}{{ end }}{{ end }}
       {{ if not $service }}{{ errorf "data-centre: key service %q not found in data/services.json" $name }}{{ end }}
-      <div class="col d-flex flex-column">
-        <div class="d-flex flex-grow-1">
-        <div class="row g-2 g-md-3 w-100">
+      <div class="col d-flex">
+        <div class="row g-2 g-md-3">
           <div class="col-md-6 order-2 order-md-1">
-            <img class="w-100 h-100 bg-white border rounded" style="object-fit: contain;" src="{{ $service.thumbnail }}" alt="{{ $service.name }}" loading="lazy">
+            <img class="w-100 h-100 bg-white border rounded" style="object-fit: contain;" src="{{ with $service.thumbnail }}{{ . }}{{ else }}/img/service_thumbnails/scilifelab.jpg{{ end }}" alt="{{ $service.name }}" loading="lazy">
           </div>
           <div class="col-md-6 order-1 order-md-2 d-flex flex-column">
-            <h3 class="h5 fw-bold">{{ $service.name }}</h3>
+            <h4 class="h5 fw-bold">{{ $service.name }}</h4>
             <p class="small mb-2">{{ $service.description }}</p>
             <div class="d-none d-md-flex gap-2 mt-auto">{{ partial "key_service_buttons.html" $service }}</div>
           </div>
           <div class="col-12 order-3 d-grid d-md-none gap-2">{{ partial "key_service_buttons.html" $service }}</div>
-        </div>
         </div>
       </div>
     {{ end }}
@@ -50,12 +47,12 @@
 {{ end }}
 {{ with .Params.operational_areas }}
 <section class="my-5 py-2" id="operational-areas" aria-labelledby="operational-areas-heading">
-  <h2 id="operational-areas-heading" class="mb-2">{{ .heading }}</h2>
+  <h3 id="operational-areas-heading" class="h2 mb-2">{{ .heading }}</h3>
   <p class="mb-4">{{ .note }}</p>
   <div class="row row-cols-1 row-cols-lg-3 gx-4 gy-5">
     {{ range .areas }}
-      <div class="col data-centre-area">
-        <h3 class="h5 fw-bold">{{ .name }}</h3>
+      <div class="col">
+        <h4 class="h5 fw-bold">{{ .name }}</h4>
         <p class="small mb-2">{{ .description }}</p>
         <p class="small mb-0">Head: {{ .head }}</p>
       </div>
