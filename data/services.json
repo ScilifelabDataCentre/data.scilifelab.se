@@ -423,7 +423,7 @@
     ],
     "name": "SciLifeLab RDM Guidelines",
     "weight": 1,
-    "description": "Free consultations and support on all aspects of data management for those working in in Swedish life science research",
+    "description": "Free consultations and support on all aspects of data management for those working in Swedish life science research",
     "thumbnail": "/img/service_thumbnails/rdm.jpg",
     "thumbnail_border": true,
     "url": "https://rdm-guidelines.scilifelab.se",
