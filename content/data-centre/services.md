@@ -1,5 +1,5 @@
 ---
-title: Data Centre services
+title: Services by SciLifeLab Data Centre
 description: All services provided by SciLifeLab Data Centre, by category
 layout: services
 ---
