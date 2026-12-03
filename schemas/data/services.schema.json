@@ -123,7 +123,7 @@
             "Enterprise IT services",
             "Operational support"
           ],
-          "description": "OPTIONAL, but required for services maintained by SciLifeLab Data Centre: the category the service is listed under on the Data Centre services page."
+          "description": "OPTIONAL, but required for services owned by SciLifeLab Data Centre: the category the service is listed under on the Data Centre services page."
         },
         "support_impact": {
           "type": "string",
@@ -159,8 +159,9 @@
         }
       },
       "if": {
+        "required": ["owner"],
         "properties": {
-          "maintained_by": { "pattern": "SciLifeLab Data Centre" }
+          "owner": { "contains": { "const": "SciLifeLab Data Centre" } }
         }
       },
       "then": {
