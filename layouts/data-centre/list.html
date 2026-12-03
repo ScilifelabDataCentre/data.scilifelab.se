@@ -23,6 +23,7 @@
       <a href="{{ .all_services.url }}">{{ .all_services.label }} <i class="bi bi-arrow-right-square-fill"></i></a>
     </div>
   </div>
+  <p class="mb-4">{{ .note }}</p>
   <div class="row row-cols-1 row-cols-lg-2 gx-4 gy-5 gy-lg-4">
     {{ range $name := .services }}
       {{ $service := "" }}
