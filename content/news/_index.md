@@ -1,6 +1,6 @@
 ---
 title: News
-description: Latest news and information from SciLifeLab Data Centre.
+description: News related to SciLifeLab Data Services.
 menu:
   bottom_support:
     name: News
@@ -8,4 +8,4 @@ menu:
     weight: 30
 ---
 
-This page displays news relevant to SciLifeLab Data Centre. News could include, for example, announcements about new services and updates to existing services.
+This page displays news relevant to the SciLifeLab Data Services strategic area. News could include, for example, announcements about new services and updates to existing services.
