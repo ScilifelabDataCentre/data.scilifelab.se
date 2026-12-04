@@ -53,24 +53,24 @@ management_group:
     - name: Javier Herrero
       roles:
         - Data Science and AI operational area lead
-    - name: Jonas Svensson
-      roles:
-        - IT Systems and Infrastructure operational area lead
-    - name: Rolf Springfeldt
-      roles:
-        - Data Centre Office operational area lead
-    - name: Cilla Martinsson-Björkdahl
-      roles:
-        - Compliance, Governance, and ELSI operational area lead
-    - name: Päivi Östling
-      roles:
-        - Health Data Infrastructure operational area lead
-    - name: Ola Spjuth
-      roles:
-        - Strategic advisor
     - name: Sverker Holmgren
       roles:
         - Strategic advisor
+    - name: Cilla Martinsson-Björkdahl
+      roles:
+        - Compliance, Governance, and ELSI operational area lead
+    - name: Ola Spjuth
+      roles:
+        - Strategic advisor
+    - name: Rolf Springfeldt
+      roles:
+        - Data Centre Office operational area lead
+    - name: Jonas Svensson
+      roles:
+        - IT Systems and Infrastructure operational area lead
+    - name: Päivi Östling
+      roles:
+        - Health Data Infrastructure operational area lead
   contact:
     email: datacentre@scilifelab.se
     linkedin: https://www.linkedin.com/company/scilifelab-data-centre/
