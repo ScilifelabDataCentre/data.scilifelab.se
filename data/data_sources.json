@@ -9,6 +9,34 @@
     "search_tags": [
       "pathogens",
       "COVID-19",
+      "datasets",
+      "SARS-CoV-2",
+      "metadata",
+      "publications"
+    ],
+    "name": "Swedish Pathogens Portal Available Datasets Archive",
+    "description": "Dataset contains archive of the manually curated collection of available COVID-19 research datasets, a resource associated with the Swedish Pathogens Portal",
+    "thumbnail": "/img/data_sources_thumbs/pathogens.png",
+    "url": "10.17044/scilifelab.35207374",
+    "data": [
+      "COVID-19",
+      "Pathogens"
+    ],
+    "thumbnail_border": true,
+    "disease_type": [
+      "Infectious Diseases"
+    ]
+  },
+  {
+    "type": [
+      "Data source"
+    ],
+    "ddls": [
+      "Epidemiology and Biology of Infection"
+    ],
+    "search_tags": [
+      "pathogens",
+      "COVID-19",
       "biobank",
       "SARS-CoV-2",
       "metadata",
