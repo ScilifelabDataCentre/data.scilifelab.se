@@ -30,7 +30,7 @@
       {{ range hugo.Data.services }}{{ if eq .name $name }}{{ $service = . }}{{ end }}{{ end }}
       {{ if not $service }}{{ errorf "data-centre: key service %q not found in data/services.json" $name }}{{ end }}
       <div class="col d-flex">
-        <div class="row g-2 g-md-3 bg-light rounded p-3 w-100 m-0">
+        <div class="row g-2 g-md-3 align-content-center bg-light rounded p-3 w-100 m-0">
           <div class="col-md-6 order-2 order-md-1">
             <img class="w-100 h-100 bg-white border rounded" style="object-fit: contain;" src="{{ with $service.thumbnail }}{{ . }}{{ else }}/img/service_thumbnails/scilifelab.jpg{{ end }}" alt="{{ $service.name }}" loading="lazy">
           </div>
@@ -61,8 +61,8 @@
 </section>
 {{ end }}
 {{ with .Params.management_group }}
-<section class="my-5 py-2" id="management-group" aria-labelledby="management-group-heading">
-  <h3 id="management-group-heading" class="h2 mb-4">{{ .heading }}</h3>
+<section class="my-4 py-2" id="management-group" aria-labelledby="management-group-heading">
+  <h3 id="management-group-heading" class="h4 mb-3">{{ .heading }}</h3>
   <div class="row row-cols-1 row-cols-lg-3 gx-4 gy-4">
     {{ range .members }}
       <div class="col">
