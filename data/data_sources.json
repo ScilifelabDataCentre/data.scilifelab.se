@@ -15,9 +15,9 @@
       "publications"
     ],
     "name": "Swedish Pathogens Portal Available Datasets Archive",
-    "description": "Dataset contains archive of the manually curated collection of available COVID-19 research datasets, a resource associated with the Swedish Pathogens Portal",
+    "description": "Dataset contains archive of the manually curated collection of available COVID-19 research datasets",
     "thumbnail": "/img/data_sources_thumbs/pathogens.png",
-    "url": "10.17044/scilifelab.35207374",
+    "url": "https://doi.org/10.17044/scilifelab.35207374",
     "data": [
       "COVID-19",
       "Pathogens"
@@ -44,7 +44,7 @@
     ],
     "name": "Swedish COVID-19 Sample Collection Database Archive",
     "description": "Dataset contains archived metadata about the COVID-19 sample collections, a resource associated with the Swedish Pathogens Portal",
-    "thumbnail": "/img/data_sources_thumbs/pathogens.png",
+    "thumbnail": "/img/data_sources_thumbs/BioBank-Sverige.png",
     "url": "https://doi.org/10.17044/scilifelab.35073844",
     "data": [
       "COVID-19",
@@ -67,11 +67,10 @@
       "COVID-19",
       "publications",
       "SARS-CoV-2",
-      "data",
-      "visualisation"
+      "data"
     ],
     "name": "Swedish COVID-19 publications",
-    "description": "A manually curated dataset and visualisation, which is openly available in the SciLifeLab Data Repository.",
+    "description": "A manually curated collection of publications, which is openly available in the SciLifeLab Data Repository.",
     "thumbnail": "/img/data_sources_thumbs/pathogens.png",
     "url": "https://doi.org/10.17044/scilifelab.14124014",
     "data": [
