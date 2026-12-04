@@ -26,7 +26,7 @@ If you have Standard HPC & GPU workloads go with Arrhenius. This is the new core
 
 If you have sensitive Personal Data (e.g., human genomic data) apply for the new Arrhenius SENS (Compute & Storage). Note that while UPPMAX’s Bianca still runs for existing continuation projects, all new sensitive data projects are moving here.
 
-__LUMI:__ If you have Heavy European/International Projects we recommend you consider applying for the Swedish partition of LUMI in Finland via [Swedish User and Project Repository (SUPR) Portal](https://supr.naiss.se/).
+__LUMI:__ If you have Heavy European/International Projects we recommend you consider applying for the Swedish partition of [LUMI](https://lumi-supercomputer.eu/) in Finland via [Swedish User and Project Repository (SUPR) Portal](https://supr.naiss.se/).
 
 __Local University Systems:__ Local clusters (like COSMOS, Kebnekaise, or Pelle) are still great if you need simpler local access or have institution-specific requirements. More about Pelle us found here  (open new page w this text:)
 
