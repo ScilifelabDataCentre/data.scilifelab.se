@@ -116,6 +116,15 @@
           "format": "uri",
           "description": "OPTIONAL: Slack channel or workspace URL for service support."
         },
+        "dc_category": {
+          "type": "string",
+          "enum": [
+            "Scientific data services",
+            "Enterprise IT services",
+            "Operational support"
+          ],
+          "description": "OPTIONAL, but required for services owned by SciLifeLab Data Centre: the category the service is listed under on the Data Centre services page."
+        },
         "support_impact": {
           "type": "string",
           "format": "uri",
@@ -148,6 +157,15 @@
           "uniqueItems": true,
           "description": "OPTIONAL: Disease types associated with the services that are also data sources."
         }
+      },
+      "if": {
+        "required": ["owner"],
+        "properties": {
+          "owner": { "contains": { "const": "SciLifeLab Data Centre" } }
+        }
+      },
+      "then": {
+        "required": ["dc_category"]
       },
       "additionalProperties": false
     }

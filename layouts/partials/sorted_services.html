@@ -1,0 +1,10 @@
+{{/* Services from data/services.json, sorted by optional "weight" (lower = earlier), then by name.
+     Services without a weight go after all weighted ones. Returns a slice. */}}
+{{ $sorted := slice }}
+{{ range hugo.Data.services }}
+  {{ $weight := 99999 }}
+  {{ if isset . "weight" }}{{ $weight = int .weight }}{{ end }}
+  {{ $key := printf "%05d-%s" $weight (lower .name) }}
+  {{ $sorted = $sorted | append (merge . (dict "sort_key" $key)) }}
+{{ end }}
+{{ return sort $sorted "sort_key" }}
