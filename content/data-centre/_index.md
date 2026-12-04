@@ -26,24 +26,52 @@ key_services:
     - SciLifeLab RDM Guidelines
 operational_areas:
   heading: Operational areas
-  note: Data Centre has 6 operational areas, each spearheaded by a member of its management group. Johan Rung is the Head of Data Centre, Hanna Kultima is the Vice Head.
+  note: Data Centre has 6 operational areas, each spearheaded by a member of its management group.
   areas:
     - name: Data Science and AI
       description: Focuses on services and activities related to acquisition or collation of scientific data. Also involves the adoption of Artificial Intelligence.
-      head: Javier Herrero
     - name: Research Data Management (RDM)
       description: Focuses on services and activities related to managing data, and ensuring that it is as open and FAIR (Findable, Accessible, Interoperable, and Reusable).
-      head: Hanna Kultima
-    - name: IT Systems and Infrastructure
-      description: Ensures that systems related to data storage and computational analyses are sufficient to meet the needs of the community.
-      head: Jonas Svensson
-    - name: Data Centre Office
-      description: Coordinates the administrative efforts of SciLifeLab Data Centre.
-      head: Rolf Springfeldt
-    - name: Compliance, Governance, and ELSI
-      description: Ensuring legal and ethical compliance related to the activities of SciLifeLab Data Centre.
-      head: Cecilia Martinsson-Björkdahl
     - name: Health Data Infrastructure
       description: Handles technical infrastructure related to the handling of health data specifically.
-      head: Päivi Östling
+    - name: IT Systems and Infrastructure
+      description: Ensures that systems related to data storage and computational analyses are sufficient to meet the needs of the community.
+    - name: Data Centre Office
+      description: Coordinates the administrative efforts of SciLifeLab Data Centre.
+    - name: Compliance, Governance, and ELSI
+      description: Ensuring legal and ethical compliance related to the activities of SciLifeLab Data Centre.
+management_group:
+  heading: Data Centre Management Group
+  members:
+    - name: Johan Rung
+      roles:
+        - Head of Data Centre
+    - name: Hanna Kultima
+      roles:
+        - Vice Head of Data Centre
+        - RDM operational area lead
+    - name: Javier Herrero
+      roles:
+        - Data Science and AI operational area lead
+    - name: Sverker Holmgren
+      roles:
+        - Strategic advisor
+    - name: Cilla Martinsson-Björkdahl
+      roles:
+        - Compliance, Governance, and ELSI operational area lead
+    - name: Ola Spjuth
+      roles:
+        - Strategic advisor
+    - name: Rolf Springfeldt
+      roles:
+        - Data Centre Office operational area lead
+    - name: Jonas Svensson
+      roles:
+        - IT Systems and Infrastructure operational area lead
+    - name: Päivi Östling
+      roles:
+        - Health Data Infrastructure operational area lead
+  contact:
+    email: datacentre@scilifelab.se
+    linkedin: https://www.linkedin.com/company/scilifelab-data-centre/
 ---

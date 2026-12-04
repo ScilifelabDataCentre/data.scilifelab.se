@@ -30,16 +30,18 @@
       {{ range hugo.Data.services }}{{ if eq .name $name }}{{ $service = . }}{{ end }}{{ end }}
       {{ if not $service }}{{ errorf "data-centre: key service %q not found in data/services.json" $name }}{{ end }}
       <div class="col d-flex">
-        <div class="row g-2 g-md-3">
-          <div class="col-md-6 order-2 order-md-1">
-            <img class="w-100 h-100 bg-white border rounded" style="object-fit: contain;" src="{{ with $service.thumbnail }}{{ . }}{{ else }}/img/service_thumbnails/scilifelab.jpg{{ end }}" alt="{{ $service.name }}" loading="lazy">
+        <div class="bg-light rounded p-3 w-100 shadow-sm">
+          <div class="row g-2 g-md-3">
+            <div class="col-md-5 order-2 order-md-1 d-flex align-items-center">
+              <img class="w-100 rounded" src="{{ with $service.thumbnail }}{{ . }}{{ else }}/img/service_thumbnails/scilifelab.jpg{{ end }}" alt="{{ $service.name }}" loading="lazy">
+            </div>
+            <div class="col-md-7 order-1 order-md-2 d-flex flex-column">
+              <h4 class="h5 fw-bold">{{ $service.name }}</h4>
+              <p class="small mb-2">{{ $service.description }}</p>
+              <div class="d-none d-md-flex flex-wrap gap-2 mt-auto">{{ partial "key_service_buttons.html" $service }}</div>
+            </div>
+            <div class="col-12 order-3 d-grid d-md-none gap-2">{{ partial "key_service_buttons.html" $service }}</div>
           </div>
-          <div class="col-md-6 order-1 order-md-2 d-flex flex-column">
-            <h4 class="h5 fw-bold">{{ $service.name }}</h4>
-            <p class="small mb-2">{{ $service.description }}</p>
-            <div class="d-none d-md-flex gap-2 mt-auto">{{ partial "key_service_buttons.html" $service }}</div>
-          </div>
-          <div class="col-12 order-3 d-grid d-md-none gap-2">{{ partial "key_service_buttons.html" $service }}</div>
         </div>
       </div>
     {{ end }}
@@ -54,11 +56,33 @@
     {{ range .areas }}
       <div class="col">
         <h4 class="h5 fw-bold">{{ .name }}</h4>
-        <p class="small mb-2">{{ .description }}</p>
-        <p class="small mb-0">Head: {{ .head }}</p>
+        <p class="small mb-0">{{ .description }}</p>
       </div>
     {{ end }}
   </div>
+  {{ with $.Params.management_group }}
+  <div class="mt-5 pt-4 border-top">
+    <h4 id="management-group-heading" class="h5 fw-normal mb-3">{{ .heading }}</h4>
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 gx-4 gy-3">
+      {{ range .members }}
+        <div class="col">
+          <p class="small fw-semibold mb-0">{{ .name }}</p>
+          {{ range .roles }}<p class="small text-muted mb-0">{{ . }}</p>{{ end }}
+        </div>
+      {{ end }}
+    </div>
+    {{ with .contact }}
+    <p class="small mt-4 mb-0">
+      <b>Contact us:</b> <a href="mailto:{{ .email }}">{{ .email }}</a>
+      <br>
+      <b>Follow us:</b>
+      <a target="_blank" href="{{ .linkedin }}" aria-label="Data Centre on LinkedIn">
+        <i class="bi bi-linkedin"></i>
+      </a>
+    </p>
+    {{ end }}
+  </div>
+  {{ end }}
 </section>
 {{ end }}
 {{ end }}
