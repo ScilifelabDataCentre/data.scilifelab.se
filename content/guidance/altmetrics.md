@@ -159,7 +159,7 @@ By working actively with alternative metrics as a tool, researchers can enhance 
 
 - **Make your resources easily shareable:** Research outputs extend beyond publications. They could also include, for example, data and promotional materials, like videos, presentation slides, and posters. By making these resources easily shareable and trackable by alternative metrics providers (e.g. by obtaining a unique identifier, like a DOI), you can significantly increase the dissemination of your work with minimal effort. A straightforward way to achieve this is by uploading these additional outputs to a general repository (e.g [SciLifeLab Data Repository](https://figshare.scilifelab.se)) and subsequently promoting them in social media.
 
-- **Write lay summaries:** One effective strategy to garner more attention is by providing a lay or popular science summary of your work. A convenient approach could involve collaborating with the [SciLifeLab Data Platform](https://data.scilifelab.se) to transform your work into a data highlight. These highlights can either be authored by the SciLifeLab Data Platform team or by you/your team.
+- **Write lay summaries:** One effective strategy to garner more attention is by providing a lay or popular science summary of your work.
 
 - **Embrace open access:** Sharing your work becomes more seamless when it's openly accessible. Aligning with FAIR and open science principles while publishing will likely optimise your alternative metrics score. For detailed practices, you can refer to resources like the [SciLifeLab Research Data Management Guidelines](https://data-guidelines.scilifelab.se).
 
