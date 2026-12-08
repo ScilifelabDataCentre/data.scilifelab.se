@@ -1,19 +1,19 @@
 {{ define "main" }}
 
 <section>
-  <div class="row mt-2 pt-2">
-    <div class="col-md-8 py-2 pe-3 vr-right">
+  <div class="row mt-4 pt-3">
+    <div class="col-md-8 py-2 pe-md-4 vr-right">
       <!-- Services list -->
       {{ with .Site.GetPage "section" "services" }}
-      <div class="row mb-2">
+      <div class="row mb-3 align-items-baseline">
         <div class="col">
-          <h3><a class="title-link" href="{{ .RelPermalink }}">SciLifeLab Data Services</a></h3>
+          <h3 class="mb-0"><a class="title-link" href="{{ .RelPermalink }}">SciLifeLab Data Services</a></h3>
         </div>
-        <div class="col mt-2 fs-6 text-end">
+        <div class="col fs-6 text-end">
           <a href="{{ .RelPermalink }}">See all services <i class="bi bi-arrow-right-square-fill"></i></a>
         </div>
       </div>
-      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-2 pb-2">
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3 pb-2">
         {{ range first 3 hugo.Data.services }}
         <div class="col">
           <div class="card-teal-25">
@@ -22,10 +22,10 @@
                   src="{{ with .thumbnail }}{{ . }}{{ else }}{{ "/img/service_thumbnails/scilifelab.jpg" }}{{ end }}"
                   alt="{{ .name }}"></a>
             </div>
-            <div class="p-2 card-teal-title">
+            <div class="px-3 py-2 card-teal-title">
               <b><a target="_self" href="{{ .url }}">{{ .name }}</a></b>
             </div>
-            <div class="p-2">
+            <div class="p-3">
               {{ .description }}
             </div>
           </div>
@@ -37,15 +37,15 @@
 
       <!-- Services list
       {{ with .Site.GetPage "section" "services" }}
-      <div class="row mb-2">
+      <div class="row mb-3 align-items-baseline">
         <div class="col">
-          <h3><a class="title-link" href="{{ .RelPermalink }}">NBIS Services</a></h3>
+          <h3 class="mb-0"><a class="title-link" href="{{ .RelPermalink }}">NBIS Services</a></h3>
         </div>
-        <div class="col mt-2 fs-6 text-end">
+        <div class="col fs-6 text-end">
           <a href="{{ .RelPermalink }}">See all services <i class="bi bi-arrow-right-square-fill"></i></a>
         </div>
       </div>
-      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-2 pb-2">
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3 pb-2">
         {{ range last 3 hugo.Data.services }}
         {{ if in .owner "nbis" }}
         <div class="col">
@@ -55,10 +55,10 @@
                   src="{{ with .thumbnail }}{{ . }}{{ else }}{{ "/img/service_thumbnails/scilifelab.jpg" }}{{ end }}"
                   alt="{{ .name }}"></a>
             </div>
-            <div class="p-2 card-teal-title">
+            <div class="px-3 py-2 card-teal-title">
               <b><a owner="_self" href="{{ .url }}">{{ .name }}</a></b>
             </div>
-            <div class="p-2">
+            <div class="p-3">
               {{ .description }}
             </div>
           </div>
@@ -71,15 +71,15 @@
 
       <!-- guidance list -->
       {{ with .Site.GetPage "section" "guidance" }}
-      <div class="row pb-2 mt-4 pt-2">
+      <div class="row mb-3 mt-5 align-items-baseline">
         <div class="col">
-          <h3><a class="title-link" href="{{ .RelPermalink }}">Guidance</a></h3>
+          <h3 class="mb-0"><a class="title-link" href="{{ .RelPermalink }}">Guidance</a></h3>
         </div>
-        <div class="col mt-2 fs-6 text-end">
+        <div class="col fs-6 text-end">
           <a href="{{ .RelPermalink }}">See all guidance <i class="bi bi-arrow-right-square-fill"></i></a>
         </div>
       </div>
-      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-2 pb-2">
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3 pb-2">
         {{ range first 3 hugo.Data.guidance }}
         <div class="col">
           <div class="card-teal-25">
@@ -88,10 +88,10 @@
                   src="{{ with .thumbnail }}{{ . }}{{ else }}{{ "/img/guidance_thumbnails/scilifelab.jpg" }}{{ end }}"
                   alt="{{ .name }}"></a>
             </div>
-            <div class="p-2 card-teal-title">
+            <div class="px-3 py-2 card-teal-title">
               <b><a target="_self" href="{{ .url }}">{{ .name }}</a></b>
             </div>
-            <div class="p-2">
+            <div class="p-3">
               {{ .description }}
             </div>
           </div>
@@ -103,16 +103,17 @@
 
     </div>
 
-    <div class="col-md-4 ms-auto py-2 ps-3">
+    <div class="col-md-4 ms-auto py-2 ps-md-4">
       <!-- News updates -->
       {{ with .Site.GetPage "section" "news" }}
-      <div class="border rounded mb-4 pb-2">
-        <div class="d-flex justify-content-between align-items-center px-3 py-2 mb-2 bg-home-news-title">
-          <h4>What's new?</h4>
+      <div class="border rounded mb-4 pb-3">
+        <div class="d-flex justify-content-between align-items-center px-3 py-3 mb-3 bg-home-news-title">
+          <h4 class="mb-0">What's new?</h4>
           <a href="{{ .RelPermalink }}">See all news <i class="bi bi-arrow-right-square-fill"></i></a>
         </div>
         <div id="news-items">
-          {{ range $index, $news := first 2 .RegularPages }}
+          {{ $news_items := first 2 .RegularPages }}
+          {{ range $index, $news := $news_items }}
           <div class="px-3">
             <span class="news-date small">
               {{ .Date | time.Format ":date_long" }}
@@ -120,7 +121,7 @@
             <h6 class="mt-1" style="line-height:1.3rem;">
               <a href="{{ .RelPermalink }}">{{ .Title }}</a>
             </h6>
-            {{ if ne $index 2}} <hr class="mx-4 my-3"> {{ end }}
+            {{ if lt (add $index 1) (len $news_items) }} <hr class="mx-4 my-3"> {{ end }}
           </div>
           {{ end }}
         </div>
@@ -133,12 +134,12 @@
       </section>
 
       <!-- DC box -->
-      <div class="support rounded">
+      <div class="support rounded p-4">
         <h4>New to SciLifeLab?</h4>
         <p>
           SciLifeLab Data Centre has produced guidance to help to get you started with using their services.
         </p>
-        <h6><a style="color:white;" href="/onboarding/"> Find out more about fellows onboarding
+        <h6 class="mb-0"><a style="color:white;" href="/onboarding/"> Find out more about fellows onboarding
             <i class="bi bi-arrow-right-circle-fill"></i></a></h6>
       </div>
 
@@ -158,12 +159,12 @@
 
 <!-- Recently published items in figshare-->
 <section style="background-image: url('/img/illustrations/bg_figshare.png');background-color: #396e74;">
-  <div class="p-3 p-lg-4 my-4">
-    <div class="row mb-3">
+  <div class="p-4 p-lg-5 my-5">
+    <div class="row mb-4 align-items-baseline">
       <div class="col text-white">
-        <h3>Recently published items in the SciLifeLab Data Repository</h3>
+        <h3 class="mb-0">Recently published items in the SciLifeLab Data Repository</h3>
       </div>
-      <div class="col-4 col-lg-3 mt-2 fs-6 text-end d-none d-md-block">
+      <div class="col-4 col-lg-3 fs-6 text-end d-none d-md-block">
         <small class="text-small text-white">(external site) </small>
         <a href="https://figshare.scilifelab.se" target="_blank" class="text-white">See all items
           <i class="bi bi-arrow-right-square-fill text-white"></i></a>
@@ -185,12 +186,12 @@
 
 <!-- recently deployed apps in serve -->
 <section style="background-image: url('/img/illustrations/bg_serve.png');background-color: #491f53;">
-  <div class="p-3 p-lg-4 my-4">
-    <div class="row mb-3">
+  <div class="p-4 p-lg-5 my-5">
+    <div class="row mb-4 align-items-baseline">
       <div class="col text-white">
-        <h3>Recent apps and models published on SciLifeLab Serve</h3>
+        <h3 class="mb-0">Recent apps and models published on SciLifeLab Serve</h3>
       </div>
-      <div class="col-4 mt-2 fs-6 text-end d-none d-md-block">
+      <div class="col-4 fs-6 text-end d-none d-md-block">
         <small class="text-small text-white">(external site) </small>
         <a href="https://serve.scilifelab.se/apps" target="_blank" class="text-white">See public apps and models
           <i class="bi bi-arrow-right-square-fill text-white"></i></a>
@@ -233,9 +234,9 @@
     // Creates html entry for latest events
     function addEvents(data){
       let eventList = data?.events;
-      let eventsHTML = `<div class="border rounded my-4 pb-2">
-                            <div class="d-flex justify-content-between align-items-center px-3 py-2 mb-1 bg-home-events-title">
-                              <h4 class="mb-1">Upcoming Events</h4>`;
+      let eventsHTML = `<div class="border rounded mb-4 pb-3">
+                            <div class="d-flex justify-content-between align-items-center px-3 py-3 mb-2 bg-home-events-title">
+                              <h4 class="mb-0">Upcoming Events</h4>`;
       if (eventList.length > 0){
         eventsHTML += `<a href="/events/">See all events <i class="bi bi-arrow-right-square-fill"></i></a>`;
       }
