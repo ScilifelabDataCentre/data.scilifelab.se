@@ -9,7 +9,7 @@ images: [/img/resource_thumbnails/compute_3.jpg]
 
 ## Compute resources available for researchers in Sweden
 
-If you need compute or storage for your research, especially large-scale or sensitive data, we recommend you to go to [NAISS(National Academic Infrastructure for Supercomputing in Sweden)](https://www.naiss.se/). At SciLifeLab, NBIS works alongside NAISS through the SCoRe team to help life science researchers navigate these systems, set up bioinformatics environments, and get allocations. In addition, SciLifeLab Data Centre can support you to choose a suitable compute or storage resource.
+If you need compute or storage for your research, especially large-scale or sensitive data, we recommend you to go to [NAISS (National Academic Infrastructure for Supercomputing in Sweden)](https://www.naiss.se/). At SciLifeLab, NBIS works alongside NAISS through the SCoRe team to help life science researchers navigate these systems, set up bioinformatics environments, and get allocations. In addition, SciLifeLab Data Centre can support you to choose a suitable compute or storage resource.
 
 ### New NAISS system Arrhenius launched
 
@@ -36,11 +36,15 @@ For Uppsala University affiliates, Pelle serves as the current general-purpose U
 
 ### NAISS migration from older systems
 
-NAISS is phasing out older clusters throughout 2026: Alvis & Tetralith: Decommissioning during 2026. Dardel: Scheduled shutdown end of 2026.
-Rackham: No longer recommended for new life-science workloads. If you have active projects on these older clusters, start testing and moving your data to Arrhenius as soon as possible.
+NAISS is phasing out older clusters throughout 2026: 
+- Alvis & Tetralith: Decommissioning during 2026. 
+- Dardel: Scheduled shutdown end of 2026.
+- Rackham: No longer recommended for new life-science workloads. 
+
+If you have active projects on these older clusters, start testing and moving your data to Arrhenius as soon as possible.
 
 ### How to Apply at NAISS
 
 Submit proposals through [Swedish User and Project Repository (SUPR) Portal](https://supr.naiss.se/). The process is now streamlined so you can request compute, storage, and sensitive data allocations within a single proposal rather than filing separately.
 
-Check [SUPR](https://supr.naiss.se/) for current eligibility details (e.g., Small calls are generally open to PhD students and all researchers; Medium calls typically require assistant professor rank or equivalent). More information found [here](https://supr.naiss.se/)
+Check [SUPR](https://supr.naiss.se/) for current eligibility details (e.g. Small calls are generally open to PhD students and all researchers, Medium calls typically require assistant professor rank or equivalent). More information found [on the SUPR Portal](https://supr.naiss.se/)

@@ -12,9 +12,9 @@ This page provides an overview of the storage resources available to researchers
 
 Storage requirements vary depending on the type and volume of data, how frequently the data need to be accessed, whether they need to be processed or shared, and whether they contain sensitive or confidential information. Before choosing a service, you should check its security classification, access conditions, backup procedures, costs, and provisions for long-term preservation.
 
-If you know of storage resources that should be included on this page, please [contact SciLifeLab Data Centre](/contact/).
+If you know of additional storage resources that should be included on this page, please [contact us](/contact/).
 
-Information about computing resources for data analysis and hosting services is available on the [Accessing compute resources page]((/services/e-infrastructure/)).
+Information about computing resources for data analysis and hosting services is available on the [accessing compute resources page]((/services/e-infrastructure/)).
 
 ### Resources at your University
 
@@ -92,4 +92,4 @@ For more information about national research data services and support, see:
 
 - [Researchdata.se](https://www.researchdata.se/) – guidance on research data management and sharing in Sweden.
 
-If you have suggestions for additional resources or would like to report errors on this page, please contact SciLifeLab Data Centre.
+If you have suggestions for additional resources or would like to report errors on this page, please [contact us](/contact/).
