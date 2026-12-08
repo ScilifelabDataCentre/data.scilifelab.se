@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find a service — service map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Lora:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#1a2b31;--body:#42575D;--muted:#7A8C93;--green:#4B7C18;--green-h:#3c6413;--teal:#0B5560;--aqua:#2C8A93;--grape:#8E2D6E;--line:#E4ECEC}
+  *{box-sizing:border-box}html,body{margin:0}
+  body{font-family:"Lato",system-ui,sans-serif;color:var(--ink);background:#EEF3F3;padding:18px}
+  .sheet{width:1072px;margin:0 auto;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 18px 40px rgba(11,85,99,.16)}
+  /* top bar */
+  .top{background:linear-gradient(120deg,#07343c,#0c5a52);padding:11px 22px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+  .top .ttl{flex:1 1 320px}
+  .top .ey{color:#A7C947;font-weight:900;font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;margin:0 0 2px}
+  .top h1{font-family:"Lora",serif;font-weight:600;color:#fff;font-size:21px;margin:0}
+  .top .sb{color:#CFE6E2;font-size:11px;margin:3px 0 0}
+  .start{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+  .start .lab{color:#A7C947;font-weight:900;font-size:10px;letter-spacing:.06em;text-transform:uppercase}
+  .start a{display:inline-flex;align-items:center;background:#4B7C18;color:#fff;font-weight:800;font-size:12px;text-decoration:none;padding:8px 13px;border-radius:8px;box-shadow:0 4px 10px rgba(0,0,0,.2)}
+  .start a:hover{background:#3c6413}
+  /* grid of branches */
+  .grid{display:grid;grid-template-columns:0.92fr 1.32fr 0.92fr;gap:9px;padding:11px}
+  .col{display:flex;flex-direction:column;gap:9px}
+  .br{border:1px solid var(--line);border-radius:10px;overflow:hidden;break-inside:avoid}
+  .br-h{color:#fff;font-family:"Lora",serif;font-weight:600;font-size:13.5px;padding:7px 12px}
+  .br--teal .br-h{background:var(--teal)} .br--aqua .br-h{background:var(--aqua)}
+  .br--grape .br-h{background:var(--grape)} .br--green .br-h{background:var(--green)}
+  .br-b{padding:6px 10px 8px}
+  .opt{font-weight:900;font-size:11px;color:var(--ink);background:#EEF5F2;border-left:3px solid var(--aqua);border-radius:4px;padding:3px 8px;margin:5px 0 3px}
+  .br--teal .opt{border-left-color:var(--teal)} .br--aqua .opt{border-left-color:var(--aqua)}
+  .br--grape .opt{border-left-color:var(--grape)} .br--green .opt{border-left-color:var(--green)}
+  .br-b>.opt:first-child{margin-top:0}
+  .ind{padding-left:9px;border-left:1px dashed #CBDAD9;margin-left:3px}
+  .sub{font-size:9.5px;font-weight:800;color:var(--aqua);margin:3px 0 1px;letter-spacing:.01em}
+  .br--teal .sub{color:var(--teal)} .br--grape .sub{color:var(--grape)} .br--green .sub{color:var(--green)}
+  /* full service entry */
+  .sv{margin:2px 0 3px}
+  .sv-n{font-weight:800;font-size:10.5px;color:var(--ink);text-decoration:none}
+  .sv-n:hover{color:var(--teal)} .sv-n.nolink{color:var(--ink)}
+  .sv-d{font-size:9px;color:var(--body);line-height:1.3;margin:1px 0}
+  .ln{font-size:8.5px;color:var(--teal);text-decoration:none} .ln:hover{text-decoration:underline}
+  /* compact service entry */
+  .svc{font-size:9.5px;line-height:1.3;margin:1px 0}
+  .svc-n{font-weight:800;color:var(--ink);text-decoration:none} .svc-n:hover{color:var(--teal)} .svc-n.nolink{color:var(--ink)}
+  .svc-d{color:var(--muted)}
+  .note-sm{font-size:8.5px;color:var(--muted);font-style:italic;margin:2px 0}
+  .chips{display:flex;flex-wrap:wrap;gap:3px;margin:2px 0 3px}
+  .chiplink{font-size:8.5px;font-weight:700;color:var(--teal);background:#EAF3F1;border:1px solid #D8E7E3;border-radius:99px;padding:1.5px 7px;text-decoration:none}
+  .chiplink:hover{background:#DCECE7}
+  .xref{font-size:9px;color:var(--muted);padding-top:2px;padding-bottom:1px}
+  /* footer */
+  .foot{background:#07343c;color:#DCEBE8;padding:11px 22px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12px}
+  .foot b{color:#fff}
+  .foot a{color:#A7C947;font-weight:800;text-decoration:none}
+  .foot .em{background:rgba(167,201,71,.14);border:1px solid rgba(167,201,71,.4);border-radius:8px;padding:7px 13px;color:#fff;font-weight:800}
+  @media print{body{background:#fff;padding:0}.sheet{box-shadow:none;border-radius:0}}
+  @page{size:A4 landscape;margin:6mm}
+</style>
+<div class="sheet">
+  <div class="top">
+    <div class="ttl"><p class="ey">SciLifeLab Data Centre</p><h1>Find a service — service map</h1>
+      <p class="sb">Prefer a guided path? Use the interactive <b>Find a service</b> tool. Every name links to the service.</p></div>
+    <div class="start"><span class="lab">Start here</span>
+      <a href="https://data-guidelines.scilifelab.se" target="_blank">RDM Guidelines</a>
+      <a href="https://dsw.scilifelab.se/" target="_blank">Data Stewardship Wizard (DSW)</a></div>
+  </div>
+  <div class="grid">
+    <div class="col">
+<div class="br br--teal">
+ <div class="br-h">Computing resources</div>
+ <div class="br-b">
+  <div class="opt">Persistent service</div>
+  <div class="ind">
+   <div class="sub">▸ to share apps / models</div>
+   <div class="sv"><a class="sv-n" href="https://serve.scilifelab.se" target="_blank">SciLifeLab Serve</a><div class="sv-d">Host ML models &amp; data-science apps. Free for Swedish-affiliated researchers.</div><a class="ln" href="https://serve.scilifelab.se" target="_blank">serve.scilifelab.se</a></div>
+   <div class="sub">▸ hosting only</div>
+   <div class="sv"><a class="sv-n" href="https://supr.naiss.se/" target="_blank">Swedish Science Cloud</a><div class="sv-d">Persistent cloud servers for your own services; NVIDIA GPUs available.</div><a class="ln" href="https://supr.naiss.se/" target="_blank">supr.naiss.se</a></div>
+  </div>
+  <div class="opt">One-off computing / HPC</div>
+  <div class="ind">
+   <div class="sub">▸ modest / not sure</div><div class="svc"><a class="svc-n" href="https://supr.naiss.se/" target="_blank">NAISS Small / Medium</a><span class="svc-d"> — national HPC for most projects</span></div>
+   <div class="sub">▸ intermediate</div><div class="svc"><a class="svc-n" href="https://supr.naiss.se/" target="_blank">NAISS Large</a><span class="svc-d"> — large national allocations</span></div>
+   <div class="sub">▸ substantial</div><div class="svc"><span class="svc-n nolink">EuroHPC</span><span class="svc-d"> — Europe-wide (incl. LUMI); apply via PRACE</span></div>
+  </div>
+  <div class="opt">AI / machine learning</div>
+  <div class="ind">
+   <div class="svc"><a class="svc-n" href="https://supr.naiss.se/" target="_blank">Berzelius</a><span class="svc-d"> — GPU supercomputer for AI/ML (NSC-LiU); dedicated SciLifeLab + NSC support</span></div>
+   <div class="svc"><a class="svc-n" href="https://supr.naiss.se/" target="_blank">Alvis</a><span class="svc-d"> — NAISS GPU cluster for AI &amp; ML workloads</span></div>
+  </div>
+  <div class="opt">Storage</div><div class="ind xref">▸ see <b>Store, share or access data › Storage</b></div>
+ </div>
+</div></div>
+    <div class="col">
+<div class="br br--aqua">
+ <div class="br-h">Store, share or access data</div>
+ <div class="br-b">
+  <div class="opt">Reference datasets (genomics)</div>
+  <div class="ind">
+   <div class="sub">▸ SciLifeLab genomics references</div>
+   <div class="svc"><a class="svc-n" href="https://genomes.scilifelab.se" target="_blank">Swedish Reference Genome Portal</a><span class="svc-d"> — genome assemblies studied in Sweden</span></div>
+   <div class="svc"><a class="svc-n" href="https://swefreq.nbis.se" target="_blank">SweFreq / SweGen</a><span class="svc-d"> — Swedish population variant frequencies</span></div>
+   <div class="svc"><a class="svc-n" href="https://fega.nbis.se/" target="_blank">FEGA Sweden</a><span class="svc-d"> — sensitive Swedish genomic data (SweGen here)</span></div>
+   <div class="svc"><span class="svc-n nolink">GENMOD</span><span class="svc-d"> — annotate &amp; model genomic variants</span></div>
+   <div class="sub">▸ UPPMAX genomic resources</div>
+   <div class="note-sm">Local reference data at UPPMAX (1000 Genomes &amp; SweGen need the KGP group):</div>
+   <div class="chips"><a class="chiplink" href="https://docs.uppmax.uu.se/databases/reference_genomes/" target="_blank">Reference genomes</a> <a class="chiplink" href="https://docs.uppmax.uu.se/databases/blast/" target="_blank">BLAST databases</a> <a class="chiplink" href="https://docs.uppmax.uu.se/databases/diamond/" target="_blank">DIAMOND protein DBs</a> <a class="chiplink" href="https://docs.uppmax.uu.se/databases/ncbi/" target="_blank">NCBI taxonomy</a> <a class="chiplink" href="https://docs.uppmax.uu.se/databases/1000-genome_project/" target="_blank">1000 Genomes</a> <a class="chiplink" href="https://docs.uppmax.uu.se/databases/simons_genome/" target="_blank">Simons GDP</a> <a class="chiplink" href="https://docs.uppmax.uu.se/databases/other_local/" target="_blank">Other local data</a></div>
+  </div>
+  <div class="opt">Storage</div>
+  <div class="ind">
+   <div class="sub">▸ sensitive data</div>
+   <div class="svc"><a class="svc-n" href="https://supr.naiss.se/" target="_blank">NAISS SENS</a><span class="svc-d"> — national compute &amp; storage for sensitive data, incl. Bianca</span></div>
+   <div class="svc"><a class="svc-n" href="https://www.uu.se/en/centre/uppmax" target="_blank">UPPMAX</a><span class="svc-d"> — local sensitive-data resources (Uppsala University)</span></div>
+   <div class="svc"><span class="svc-n nolink">Cosmos-SENS</span><span class="svc-d"> — sensitive-data resources (Lund University)</span></div>
+   <div class="svc"><a class="svc-n" href="https://datahub.aida.scilifelab.se" target="_blank">AIDA DGX-2 Service</a><span class="svc-d"> — GPU for AI on sensitive medical imaging; free for AIDA partners</span></div>
+   <div class="sub">▸ non-sensitive</div>
+   <div class="svc"><span class="svc-n nolink">Resources at your university</span><span class="svc-d"> — often the only storage available, and the easiest route</span></div>
+   <div class="svc"><a class="svc-n" href="https://data.scilifelab.se/services" target="_blank">SciLifeLab FAIR Storage</a><span class="svc-d"> — FAIR-aligned storage from the Data Centre</span></div>
+   <div class="svc"><a class="svc-n" href="https://supr.naiss.se/" target="_blank">NAISS Swestore</a><span class="svc-d"> — national large-scale research-data storage</span></div>
+  </div>
+  <div class="opt">Data transfer</div>
+  <div class="ind"><div class="sv"><a class="sv-n" href="https://delivery.scilifelab.se/" target="_blank">Data Delivery System (DDS)</a><div class="sv-d">Securely deliver &amp; receive data to/from SciLifeLab units.</div><a class="ln" href="https://delivery.scilifelab.se/" target="_blank">delivery.scilifelab.se</a></div></div>
+  <div class="opt">Publish / share in a repository</div>
+  <div class="ind">
+   <div class="sub">▸ open data</div><div class="svc"><a class="svc-n" href="https://figshare.scilifelab.se/" target="_blank">SciLifeLab Data Repository</a><span class="svc-d"> — publish data, posters &amp; presentations</span></div>
+   <div class="sub">▸ sensitive / controlled access</div><div class="svc"><a class="svc-n" href="https://fega.nbis.se/" target="_blank">FEGA Sweden</a><span class="svc-d"> — Federated EGA node — check your university has a FEGA agreement</span></div>
+  </div>
+ </div>
+</div></div>
+    <div class="col">
+<div class="br br--grape">
+ <div class="br-h">Analyse data</div>
+ <div class="br-b">
+  <div class="opt">Sequence, omics or other data</div>
+  <div class="ind">
+   <div class="svc"><a class="svc-n" href="https://nbis.se/get-support" target="_blank">NBIS bioinformatics support</a><span class="svc-d"> — tailored bioinformatics support &amp; consultation</span></div>
+   <div class="svc"><a class="svc-n" href="https://nf-co.re" target="_blank">nf-core pipelines</a><span class="svc-d"> — community Nextflow pipelines (Sarek, rnafusion…)</span></div>
+   <div class="svc"><a class="svc-n" href="https://serve.scilifelab.se" target="_blank">SciLifeLab Serve</a><span class="svc-d"> — host R Shiny &amp; data-science apps</span></div>
+  </div>
+  <div class="opt">Images</div>
+  <div class="ind">
+   <div class="svc"><a class="svc-n" href="https://bioimage.io" target="_blank">BioImage.io</a><span class="svc-d"> — community models &amp; tools for bioimage analysis</span></div>
+   <div class="svc"><a class="svc-n" href="https://tissuumaps.github.io/" target="_blank">TissUUmaps</a><span class="svc-d"> — browser viewer for spatial / tissue image data</span></div>
+   <div class="svc"><a class="svc-n" href="https://datahub.aida.scilifelab.se" target="_blank">AIDA Data Hub</a><span class="svc-d"> — medical-imaging data resources</span></div>
+   <div class="svc"><a class="svc-n" href="https://datahub.aida.scilifelab.se" target="_blank">AIDA DGX-2 Service</a><span class="svc-d"> — GPU for AI on sensitive medical imaging</span></div>
+  </div>
+ </div>
+</div>
+<div class="br br--green">
+ <div class="br-h">Share methods, code &amp; courses</div>
+ <div class="br-b">
+  <div class="opt">Code, apps or models</div><div class="ind"><div class="svc"><a class="svc-n" href="https://serve.scilifelab.se" target="_blank">SciLifeLab Serve</a><span class="svc-d"> — share ML models &amp; data-science apps</span></div></div>
+  <div class="opt">Courses or training</div><div class="ind"><div class="svc"><a class="svc-n" href="https://training.scilifelab.se" target="_blank">SciLifeLab Training Hub</a><span class="svc-d"> — find courses, or share your own</span></div></div>
+  <div class="opt">Lab or bioinformatics protocols</div><div class="ind"><div class="svc"><a class="svc-n" href="https://www.scilifelab.se/data-ai/protocols/" target="_blank">SciLifeLab Protocols</a><span class="svc-d"> — create &amp; share lab/bioinformatics protocols</span></div></div>
+ </div>
+</div></div>
+  </div>
+  <div class="foot">
+    <span>Not sure which service fits? <b>The Data Centre is here to help</b> — tell us about your needs.</span>
+    <span class="em">Contact: <a href="mailto:datacentre@scilifelab.se">datacentre@scilifelab.se</a></span>
+  </div>
+</div>
+</html>

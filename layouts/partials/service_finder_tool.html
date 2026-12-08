@@ -1,0 +1,198 @@
+<div id="service-finder">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Lora:wght@600&display=swap" rel="stylesheet">
+<style>
+  #service-finder{--ink:#1a2b31;--body:#42575D;--muted:#7A8C93;--green:#4B7C18;--green-h:#3c6413;--teal:#0B5560;--teal-d:#1d6e77;--lime:#A7C947;--line:#E4ECEC}
+  #service-finder,#service-finder *{box-sizing:border-box}
+  #service-finder{font-family:"Lato",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);padding:10px 0 30px}
+  #service-finder .wrap{max-width:1060px;margin:0 auto}
+  #service-finder .tool{background:#fff;border:1px solid #EFF3F3;border-radius:18px;overflow:hidden;box-shadow:0 22px 46px rgba(11,85,99,.16),0 6px 14px rgba(8,47,55,.09)}
+  #service-finder .head{position:relative;min-height:120px;display:flex;align-items:center;background:#062a31}
+  #service-finder .head .bg{position:absolute;inset:0}#service-finder .head .bg svg{position:absolute;inset:0;width:100%;height:100%}
+  #service-finder .head .scrim{position:absolute;inset:0;background:linear-gradient(90deg,rgba(2,19,25,.72),rgba(2,19,25,.5) 55%,rgba(2,19,25,.34))}
+  #service-finder .head .c{position:relative;padding:20px 28px}
+  #service-finder .head .ey{color:var(--lime);font-weight:700;font-size:12px;letter-spacing:.05em;text-transform:uppercase;margin:0 0 5px;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+  #service-finder .head h1{font-family:"Lora",serif;font-weight:600;color:#fff;font-size:25px;margin:0 0 4px;text-shadow:0 1px 12px rgba(0,0,0,.55)}
+  #service-finder .head .sub{color:#DCEBE8;font-size:13.5px;margin:0;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+  #service-finder .grid{display:grid;grid-template-columns:1.25fr 1fr;gap:0}
+  @media(max-width:820px){#service-finder .grid{grid-template-columns:1fr}}
+  #service-finder .ask{padding:24px 26px;background:linear-gradient(165deg,#0c434d,#082f37)}
+  @media(max-width:820px){#service-finder .ask{border-bottom:1px solid var(--line)}}
+  #service-finder .ask .q{color:#fff}
+  #service-finder .ask .info p{color:#D6E7E7}
+  #service-finder .ask .opt{box-shadow:0 5px 14px rgba(0,0,0,.2)}
+  #service-finder .ask .btn-t{color:#9FC2C4}
+  #service-finder .ask .btn-t:hover{color:#fff}
+  #service-finder .ask .cta a{border-color:rgba(255,255,255,.28);color:#CFE7E4}
+  #service-finder .ask .cta a:hover{background:rgba(255,255,255,.08)}
+  #service-finder .side{padding:22px 24px;background:#F7FAFA}
+  #service-finder .path{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px;min-height:4px}
+  #service-finder .chip{font-size:11.5px;color:var(--teal-d);background:#EAF3F1;border:1px solid #D8E7E3;border-radius:99px;padding:3px 9px}
+  #service-finder .q{font-family:"Lora",serif;font-weight:600;font-size:20px;line-height:1.28;margin:2px 0 15px}
+  #service-finder .info p{font-size:14.5px;line-height:1.6;color:var(--body);margin:0 0 14px}
+  #service-finder .opts{display:flex;flex-direction:column;gap:9px}
+  #service-finder .opt{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:left;background:#fff;border:1.5px solid #DCE7E7;border-radius:11px;padding:13px 15px;cursor:pointer;font:inherit;font-size:14.5px;font-weight:700;color:var(--ink);transition:.15s}
+  #service-finder .opt:hover{border-color:var(--teal);background:#F3F9F8;transform:translateY(-1px)}
+  #service-finder .opt .arw{color:var(--teal)}
+  #service-finder .nav{display:flex;gap:14px;margin-top:18px}
+  #service-finder .btn-t{background:none;border:0;font:inherit;font-size:13.5px;font-weight:700;color:var(--muted);cursor:pointer;padding:5px 0}
+  #service-finder .btn-t:hover{color:var(--ink)}
+  #service-finder .cta{display:flex;margin-top:12px}
+  #service-finder .cta a{flex:1;text-align:center;background:none;border:1.5px solid #CFE1E1;color:var(--teal-d);text-decoration:none;font-weight:700;font-size:13px;padding:10px;border-radius:10px}
+  #service-finder .cta a:hover{background:#F3F9F8}
+  #service-finder .result .top{background:linear-gradient(135deg,#083b45,#0c5a52);border-radius:12px 12px 0 0;padding:16px 18px}
+  #service-finder .result .kick{color:var(--lime);font-size:11px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+  #service-finder .result h2{font-family:"Lora",serif;font-weight:600;color:#fff;font-size:20px;margin:0}
+  #service-finder .result{box-shadow:0 0 0 1px rgba(255,255,255,.12),0 20px 38px rgba(0,0,0,.42);border-radius:12px}
+  #service-finder .result .in{border:1px solid #BEDFCF;border-top:0;border-radius:0 0 12px 12px;padding:18px;background:#F4FAF6}
+  #service-finder .result .in>p{font-size:14.5px;color:var(--body);line-height:1.55;margin:0 0 14px}
+  #service-finder .svcs{display:flex;flex-direction:column;gap:11px}
+  #service-finder .svc{display:flex;align-items:center;justify-content:space-between;gap:11px;text-decoration:none;border:1px solid #B8DEC9;border-left:5px solid var(--lime);border-radius:11px;padding:15px 16px;background:#E8F5ED;transition:.15s}
+  #service-finder a.svc:hover{background:#DDF0E4;border-left-color:var(--teal);transform:translateY(-1px)}
+  #service-finder .svc__t{font-weight:800;color:var(--ink);font-size:16px}#service-finder .svc__d{font-size:13px;color:var(--body);margin-top:3px;line-height:1.45}
+  #service-finder .svc__a{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:800;color:var(--green-h);margin-top:8px}
+  #service-finder .svc .arw{color:var(--teal);flex:0 0 auto}
+  #service-finder .note{font-size:12px;color:var(--muted);background:#F5F9F9;border-radius:8px;padding:9px 11px;margin-top:10px;line-height:1.5}
+  #service-finder .side h3{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:0 0 4px;font-weight:900}
+  #service-finder .side .cnt{font-family:"Lora",serif;font-size:22px;color:var(--teal);margin:0 0 3px}
+  #service-finder .side .hint{font-size:12px;color:var(--muted);margin:0 0 14px;line-height:1.45}
+  #service-finder .cand{display:block;width:100%;text-align:left;border:1px solid #E1EAEA;border-radius:10px;background:#fff;padding:10px 12px;margin-bottom:8px;cursor:pointer;font:inherit;transition:.15s}
+  #service-finder .cand:hover{border-color:var(--teal);box-shadow:0 5px 14px rgba(11,85,99,.08);transform:translateY(-1px)}
+  #service-finder .cand.on{border-color:var(--lime);border-width:2px;background:#FBFEF4}
+  #service-finder .cand .ct{font-weight:700;font-size:13.5px;color:var(--ink)}
+  #service-finder .cand .cs{font-size:11.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+  #service-finder .found{display:flex;align-items:center;flex-wrap:wrap;gap:13px;padding:20px 28px;background:linear-gradient(180deg,#E4F2E8,#EEF6F0);border-bottom:1px solid #D2E5D9}
+  #service-finder .found__lab{font-size:13px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:var(--green-h)}
+  #service-finder .found__btn{display:inline-flex;align-items:center;gap:7px;background:var(--green);border:0;border-radius:10px;padding:12px 19px;font-weight:800;font-size:15px;color:#fff;text-decoration:none;box-shadow:0 5px 13px rgba(75,124,24,.24);transition:.15s}
+  #service-finder .found__btn:hover{background:var(--green-h);transform:translateY(-1px)}
+  #service-finder .found__note{font-size:13px;color:var(--body);flex-basis:100%;margin-top:1px}
+  #service-finder .minilink{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:700;color:var(--teal-d);background:#EAF3F1;border:1px solid #D8E7E3;border-radius:99px;padding:5px 12px;text-decoration:none;transition:.15s}
+  #service-finder .minilink:hover{background:#DCECE7;border-color:var(--teal)}
+  #service-finder .sft-modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(6,30,34,.55);z-index:50;padding:20px}
+  #service-finder .sft-modal.on{display:flex}
+  #service-finder .sft-modal__card{background:#fff;border-radius:16px;max-width:390px;width:100%;padding:26px;box-shadow:0 30px 60px rgba(8,47,55,.35);text-align:center}
+  #service-finder .sft-modal__q{font-family:"Lora",serif;font-weight:600;font-size:18px;color:var(--ink);margin:0;line-height:1.3}
+  #service-finder .sft-modal__em{font-size:14.5px;color:var(--teal-d);font-weight:800;background:#EEF5F2;border:1px solid #D8E7E3;border-radius:9px;padding:9px 13px;margin:14px 0 20px;display:inline-block;word-break:break-all}
+  #service-finder .sft-modal__btns{display:flex;gap:10px}
+  #service-finder .sft-modal__btn{flex:1;border-radius:10px;padding:12px;font:inherit;font-weight:800;font-size:14px;cursor:pointer;border:1.5px solid #CFE1E1;background:#fff;color:var(--teal-d);transition:.15s}
+  #service-finder .sft-modal__btn:hover{background:#F3F9F8}
+  #service-finder .sft-modal__btn--p{background:var(--teal);border-color:var(--teal);color:#fff}
+  #service-finder .sft-modal__btn--p:hover{background:#093f48}
+</style>
+<div class="wrap"><div class="tool">
+  <div class="head"><div class="bg"><svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 2000 340" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <linearGradient id="sft-hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2c6672"/><stop offset="0.5" stop-color="#30a0b4"/><stop offset="1" stop-color="#65c577"/></linearGradient>
+  <linearGradient id="sft-atmo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#233e47" stop-opacity="0.35"/><stop offset="0.5" stop-color="#233e47" stop-opacity="0"/><stop offset="1" stop-color="#233e47" stop-opacity="0.22"/></linearGradient>
+  <radialGradient id="sft-core" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/><stop offset="30%" stop-color="#ffff8a" stop-opacity="0.22"/><stop offset="100%" stop-color="#ffff8a" stop-opacity="0"/></radialGradient>
+  <radialGradient id="sft-vigB" cx="50%" cy="46%" r="72%"><stop offset="58%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.2"/></radialGradient>
+  <filter id="sft-bk"><feGaussianBlur stdDeviation="24"/></filter><filter id="sft-sf"><feGaussianBlur stdDeviation="6"/></filter>
+  <filter id="sft-gl" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ </defs>
+ <rect fill="url(#sft-hg)"/><g filter="url(#sft-bk)"><circle cx="180" cy="120" r="90" fill="#35f6e9" opacity="0.3"/><circle cx="520" cy="240" r="120" fill="#65c577" opacity="0.28"/><circle cx="980" cy="90" r="100" fill="#35c6d4" opacity="0.26"/><circle cx="1450" cy="250" r="130" fill="#66d777" opacity="0.24"/><circle cx="1720" cy="110" r="110" fill="#ffff8a" opacity="0.14"/><circle cx="1180" cy="260" r="90" fill="#35f6e9" opacity="0.2"/></g><rect width="2000" height="340" fill="url(#sft-atmo)"/>
+ <g fill="none" filter="url(#sft-sf)" opacity="0.7"><path d="M-80 86 C269 109,595 122,960 145" stroke="#aeffff" stroke-width="1.1" opacity="0.51"/><path d="M-80 143 C339 104,750 135,1210 96" stroke="#ffff8a" stroke-width="1.3" opacity="0.4"/><path d="M-80 188 C319 179,706 96,1138 87" stroke="#aeffff" stroke-width="1.6" opacity="0.47"/><path d="M-80 217 C370 245,818 70,1320 98" stroke="#deffff" stroke-width="1.4" opacity="0.52"/></g>
+ <g fill="none" filter="url(#sft-gl)"><path d="M-80 76 C317 101,701 174,1131 199" stroke="#ffff8a" stroke-width="1.2" opacity="0.73"/><path d="M-80 111 C288 148,637 121,1028 158" stroke="#deffff" stroke-width="1.7" opacity="0.41"/><path d="M-80 162 C274 133,607 231,979 202" stroke="#96ffff" stroke-width="1.9" opacity="0.71"/><path d="M-80 194 C347 229,768 82,1239 117" stroke="#ffff8a" stroke-width="1.4" opacity="0.42"/><path d="M-80 244 C264 221,585 114,943 91" stroke="#c6ffff" stroke-width="1.7" opacity="0.47"/></g>
+ <g stroke="#f6ffff" stroke-width="1.2" opacity="0.5" filter="url(#sft-gl)" fill="none"><path d="M880 150 L950 90"/><path d="M950 90 L1030 180"/><path d="M1030 180 L1110 120"/><path d="M1110 120 L1180 220"/><path d="M1180 220 L1260 150"/><path d="M1260 150 L1330 210"/><path d="M1260 150 L1300 90"/><path d="M1330 210 L1300 90"/><path d="M1330 210 L1400 150"/><path d="M1300 90 L1400 150"/></g>
+ <g filter="url(#sft-gl)"><circle cx="880" cy="150" r="4.2" fill="#ffffff"/><circle cx="950" cy="90" r="4.2" fill="#ffffff"/><circle cx="1030" cy="180" r="6.5" fill="#ffffbf"/><circle cx="1030" cy="180" r="2.6" fill="#ffffff"/><circle cx="1110" cy="120" r="4.2" fill="#ffffff"/><circle cx="1180" cy="220" r="4.2" fill="#ffffff"/><circle cx="1260" cy="150" r="6.5" fill="#ffffbf"/><circle cx="1260" cy="150" r="2.6" fill="#ffffff"/><circle cx="1330" cy="210" r="4.2" fill="#ffffff"/><circle cx="1300" cy="90" r="4.2" fill="#ffffff"/><circle cx="1400" cy="150" r="6.5" fill="#ffffbf"/><circle cx="1400" cy="150" r="2.6" fill="#ffffff"/></g>
+ <circle cx="1660" cy="168" r="150" fill="url(#sft-core)"/><g filter="url(#sft-gl)"><circle cx="1713" cy="246" r="2.4" fill="#ffff8a" opacity="0.41"/><circle cx="1487" cy="166" r="1.6" fill="#deffff" opacity="0.25"/><circle cx="1570" cy="264" r="1.5" fill="#deffff" opacity="0.25"/><circle cx="1653" cy="135" r="4.1" fill="#ffffff" opacity="0.77"/><circle cx="1750" cy="150" r="3.2" fill="#f5ff7e" opacity="0.59"/><circle cx="1663" cy="195" r="4.3" fill="#74ffff" opacity="0.81"/><circle cx="1791" cy="84" r="1.4" fill="#deffff" opacity="0.25"/><circle cx="1673" cy="114" r="3.4" fill="#deffff" opacity="0.62"/><circle cx="1711" cy="150" r="4.0" fill="#f5ff7e" opacity="0.74"/><circle cx="1646" cy="110" r="3.2" fill="#deffff" opacity="0.59"/><circle cx="1685" cy="60" r="1.5" fill="#ffffff" opacity="0.25"/><circle cx="1629" cy="264" r="1.9" fill="#f5ff7e" opacity="0.31"/><circle cx="1653" cy="152" r="4.7" fill="#ffffff" opacity="0.89"/><circle cx="1742" cy="186" r="3.4" fill="#ffffff" opacity="0.62"/><circle cx="1701" cy="198" r="3.9" fill="#deffff" opacity="0.72"/><circle cx="1685" cy="164" r="4.7" fill="#74ffff" opacity="0.89"/><circle cx="1713" cy="265" r="1.7" fill="#ffff8a" opacity="0.28"/><circle cx="1699" cy="169" r="4.4" fill="#74ffff" opacity="0.83"/><circle cx="1754" cy="135" r="3.0" fill="#74ffff" opacity="0.53"/><circle cx="1483" cy="170" r="1.5" fill="#ffffff" opacity="0.25"/></g>
+ <g filter="url(#sft-bk)"><circle cx="120" cy="250" r="70" fill="#35f6e9" opacity="0.18"/><circle cx="1880" cy="120" r="90" fill="#ffff8a" opacity="0.12"/><circle cx="760" cy="60" r="60" fill="#aeffff" opacity="0.12"/></g><rect width="2000" height="340" fill="url(#sft-vigB)"/>
+</svg></div><div class="scrim"></div>
+    <div class="c"><p class="ey">SciLifeLab Data Centre</p><h1>Find a service</h1>
+      <p class="sub">Answer to narrow &mdash; or jump straight to any option on the right. The shortlist is always in view.</p></div></div>
+  <div class="found" id="sft-starthere">
+    <span class="found__lab">Start here</span>
+    <a class="found__btn" target="_blank" href="https://data-guidelines.scilifelab.se">RDM Guidelines</a>
+    <a class="found__btn" target="_blank" href="https://dsw.scilifelab.se/">Data Stewardship Wizard (DSW)</a>
+    <span class="found__note">Good practice for every project &mdash; plan your data before you start.</span>
+  </div>
+  <div class="grid">
+    <div class="ask"><div class="path" id="sft-path"></div><div id="sft-panel"></div><div class="nav" id="sft-nav"></div></div>
+    <div class="side"><h3>Services still matching</h3><p class="cnt" id="sft-cnt">&mdash;</p>
+      <p class="hint" id="sft-hint"></p><div id="sft-list"></div></div>
+  </div>
+</div></div>
+<div class="sft-modal" id="sft-modal" onclick="if(event.target===this)SFT.closeModal()">
+  <div class="sft-modal__card" role="dialog" aria-sft-modal="true">
+    <p class="sft-modal__q" id="sft-modalQ">Copy this email to your clipboard?</p>
+    <span class="sft-modal__em" id="sft-modalEm"></span>
+    <div class="sft-modal__btns">
+      <button class="sft-modal__btn" onclick="SFT.closeModal()">Cancel</button>
+      <button class="sft-modal__btn sft-modal__btn--p" id="sft-modalCopy">Copy</button>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+const CONTACT="mailto:datacentre@scilifelab.se",SUPR="https://supr.naiss.se/",SERVICES="https://data.scilifelab.se/services",GUIDE="https://data-guidelines.scilifelab.se",DSW="https://dsw.scilifelab.se/";
+const NODES={
+ start:{type:"info",h:"Let\u2019s find the right service",p:"Answer a few questions, or pick any service from the shortlist on the right at any time. The two foundational basics are pinned at the top.",opts:[{label:"Start",next:"qmain"}]},
+
+
+
+ qmain:{type:"q",h:"What are you looking for?",opts:[{label:"Computing resources",next:"q7"},{label:"Store, share or access data",next:"q4"},{label:"Analyse data",next:"qanalyse"},{label:"Share methods, code & courses",next:"qshare"}]},
+ q4:{type:"q",h:"What do you need for your data?",opts:[{label:"Reference datasets",next:"qgen"},{label:"Storage",next:"q5"},{label:"Data transfer",next:"r_dds"},{label:"A repository to publish/share",next:"qpublish"},{label:"Not sure",next:"r_contact"}]},
+ qpublish:{type:"q",h:"Will you share sensitive or controlled-access data (e.g. human/personal omics)?",opts:[{label:"No — open data",next:"r_repo"},{label:"Yes — sensitive / controlled access",next:"r_fega"}]},
+ qanalyse:{type:"q",h:"What are you analysing?",opts:[{label:"Sequence, omics or other data",next:"r_analyse"},{label:"Images",next:"r_imaging"}]},
+ r_analyse:{type:"r",kick:"Recommended services",h:"Analysis support & apps",services:[{name:"NBIS bioinformatics support",desc:"Tailored bioinformatics support and consultation across omics areas.",url:"https://nbis.se/get-support"},{name:"nf-core pipelines",desc:"Community-curated Nextflow analysis pipelines (Sarek, rnafusion, raredisease, and more).",url:"https://nf-co.re"},{name:"SciLifeLab Serve — Shiny apps",desc:"Host R Shiny and other data-science apps and dashboards. Free for Swedish-affiliated researchers.",url:"https://serve.scilifelab.se"}]},
+ r_dds:{type:"r",kick:"Recommended",h:"Data transfer",services:[{name:"Data Delivery System (DDS)",desc:"Securely deliver and receive data to and from SciLifeLab units.",url:"https://delivery.scilifelab.se/"}]},
+ r_fega:{type:"r",kick:"Recommended",h:"Share sensitive data",p:"For sharing sensitive or controlled-access human data under appropriate legal safeguards.",services:[{name:"FEGA Sweden",desc:"The Swedish Federated EGA node for sharing sensitive genomic/human data.",url:"https://fega.nbis.se/"}],note:"Check whether your university has signed a FEGA Sweden agreement before you start — submission requires an institutional agreement to be in place."},
+ qgen:{type:"q",h:"Are you working with genomics?",opts:[{label:"Yes",next:"qgenkind"},{label:"No",next:"r_contact"}]},
+ qgenkind:{type:"q",h:"Which genomic resources would you like?",opts:[{label:"SciLifeLab genomics references",next:"r_genomics"},{label:"UPPMAX genomic resources",next:"r_genomics_uppmax"}]},
+ q5:{type:"q",h:"Will you handle sensitive data?",opts:[{label:"Yes",next:"r_sens"},{label:"No",next:"r_storage"}]},
+ q7:{type:"q",h:"Do you need a persistent service?",opts:[{label:"Yes",next:"q8"},{label:"No",next:"q6"}]},
+ q8:{type:"q",h:"Wish to share apps or models?",opts:[{label:"Yes",next:"r_serve"},{label:"No",next:"r_cloud"}]},
+ q6:{type:"q",h:"What kind of resource do you need?",opts:[{label:"Storage",next:"r_storage"},{label:"Computing / HPC",next:"q9"},{label:"AI / machine learning",next:"r_aiml"}]},
+ q9:{type:"q",h:"How large is your computing need?",opts:[{label:"Modest / not sure",next:"r_small"},{label:"Intermediate",next:"r_large"},{label:"Substantial",next:"r_eurohpc"}]},
+ qshare:{type:"q",h:"What would you like to share or find?",opts:[{label:"Code, apps or models",next:"r_serve"},{label:"Courses or training",next:"r_training"},{label:"Lab or bioinformatics protocols",next:"r_protocols"}]},
+ r_repo:{type:"r",kick:"Recommended",h:"Publish & share data",services:[{name:"SciLifeLab Data Repository",desc:"Publish and share data, posters, presentations and more.",url:"https://figshare.scilifelab.se/"}]},
+ r_imaging:{type:"r",kick:"Recommended services",h:"Image analysis",services:[{name:"BioImage.io",desc:"Community models and tools for bioimage analysis.",url:"https://bioimage.io"},{name:"TissUUmaps",desc:"Browser-based viewer for spatial/tissue image data.",url:"https://tissuumaps.github.io/"},{name:"AIDA Data Hub",desc:"Medical imaging data resources.",url:"https://datahub.aida.scilifelab.se"},{name:"AIDA DGX-2 Service",desc:"GPU compute for training AI on sensitive medical-imaging data.",apply:"Free for AIDA partners — contact aida@nbis.se.",url:"https://datahub.aida.scilifelab.se"}]},
+ r_genomics:{type:"r",kick:"Recommended services",h:"Genomics reference",services:[{name:"Swedish Reference Genome Portal",desc:"Genome assemblies studied in Sweden.",url:"https://genomes.scilifelab.se"},{name:"SweFreq / SweGen",desc:"Swedish population variant frequencies.",url:"https://swefreq.nbis.se"},{name:"FEGA Sweden",desc:"Federated EGA node for accessing sensitive Swedish genomic data (SweGen available here).",url:"https://fega.nbis.se/"},{name:"GENMOD",desc:"Annotate and model genomic variants."}]},
+ r_genomics_uppmax:{type:"r",kick:"Recommended services",h:"UPPMAX genomic resources",p:"Reference data stored locally at UPPMAX. 1000 Genomes and SweGen require membership in the UPPMAX “KGP” group (request via support@uppmax.uu.se).",services:[{name:"Reference genomes",desc:"Reference genomes stored locally at UPPMAX.",url:"https://docs.uppmax.uu.se/databases/reference_genomes/"},{name:"BLAST databases",desc:"Local copies of NCBI BLAST databases.",url:"https://docs.uppmax.uu.se/databases/blast/"},{name:"DIAMOND protein databases",desc:"Pre-built DIAMOND protein alignment databases.",url:"https://docs.uppmax.uu.se/databases/diamond/"},{name:"NCBI taxonomy databases",desc:"Local copies of the NCBI Taxonomy databases.",url:"https://docs.uppmax.uu.se/databases/ncbi/"},{name:"1000 Genomes Project",desc:"1000 Genomes data available locally (KGP group).",url:"https://docs.uppmax.uu.se/databases/1000-genome_project/"},{name:"Simons Genome Diversity Project",desc:"SGDP datasets available locally.",url:"https://docs.uppmax.uu.se/databases/simons_genome/"},{name:"Other local data resources",desc:"Further bioinformatics-oriented local datasets.",url:"https://docs.uppmax.uu.se/databases/other_local/"}]},
+ r_sens:{type:"r",kick:"Recommended services",h:"Sensitive data",p:"Archival / long-term storage remains your hosting organisation\u2019s responsibility.",services:[{name:"NAISS SENS",desc:"National compute and storage for sensitive data such as human genetic data (includes Bianca).",apply:"Apply via SUPR.",url:SUPR},{name:"UPPMAX",desc:"Local sensitive-data resources if you are affiliated with Uppsala University.",url:"https://www.uu.se/en/centre/uppmax"},{name:"Cosmos-SENS",desc:"Sensitive-data resources if you are affiliated with Lund University."},{name:"AIDA DGX-2 Service",desc:"GPU compute for training AI on sensitive medical-imaging data.",apply:"Free for AIDA partners \u2014 contact aida@nbis.se.",url:"https://datahub.aida.scilifelab.se"}]},
+ r_storage:{type:"r",kick:"Recommended services",h:"Storage",services:[{name:"Resources at your university",desc:"Your university IT often provides storage — in many cases the only storage available to you, and usually the easiest route. Contact your local IT department."},{name:"SciLifeLab FAIR Storage",desc:"FAIR-aligned storage from the Data Centre.",url:SERVICES},{name:"NAISS Swestore",desc:"National large-scale research-data storage.",apply:"Apply via SUPR.",url:SUPR}]},
+ r_serve:{type:"r",kick:"Recommended",h:"Share code, apps & models",services:[{name:"SciLifeLab Serve",desc:"Share ML models and data-science apps. Free for Swedish-affiliated researchers.",url:"https://serve.scilifelab.se"}]},
+ r_cloud:{type:"r",kick:"Recommended",h:"Persistent service",services:[{name:"Swedish Science Cloud",desc:"Persistent cloud servers to host your own services and applications, with NVIDIA GPUs available.",apply:"Apply via SUPR.",url:SUPR}]},
+ r_small:{type:"r",kick:"Recommended",h:"Modest computing need",services:[{name:"NAISS Small / Medium",desc:"National HPC compute for most life-science projects — analysis, simulation and modest-to-mid-size jobs.",apply:"Apply via SUPR, or use your university’s resources.",url:SUPR}]},
+ r_large:{type:"r",kick:"Recommended",h:"Intermediate computing need",services:[{name:"NAISS Large",desc:"Large-scale national HPC allocations for demanding compute projects.",apply:"Apply for NAISS Large calls via SUPR.",url:SUPR}]},
+ r_eurohpc:{type:"r",kick:"Recommended",h:"Substantial computing need",services:[{name:"EuroHPC",desc:"Europe-wide supercomputers (including LUMI) for the very largest workloads.",apply:"Apply via the PRACE Peer-Review Tool, or for the Swedish share via SUPR."}]},
+ r_aiml:{type:"r",kick:"Recommended services",h:"AI / machine learning",services:[{name:"Berzelius",desc:"National GPU supercomputer for AI/ML at NSC-LiU, with a dedicated SciLifeLab + NSC support team.",apply:"Apply via SUPR.",url:SUPR},{name:"Alvis",desc:"NAISS GPU cluster dedicated to AI and machine-learning workloads.",apply:"Apply via SUPR.",url:SUPR}]},
+ r_training:{type:"r",kick:"Recommended",h:"Training",services:[{name:"SciLifeLab Training Hub",desc:"Find courses, or share your own.",url:"https://training.scilifelab.se"}]},
+ r_protocols:{type:"r",kick:"Recommended",h:"Protocols",services:[{name:"SciLifeLab Protocols",desc:"Create and share lab/bioinformatics protocols (protocols.io).",url:"https://www.scilifelab.se/data-ai/protocols/"}]},
+ r_contact:{type:"r",kick:"We\u2019ll help you",h:"Data Centre is there for you",p:"Tell us about your needs and we\u2019ll help you find the right service.",services:[{name:"Contact the Data Centre",desc:"datacentre@scilifelab.se",url:CONTACT}]}
+};
+const SHORT={r_analyse:"Analysis support & apps",r_dds:"Data transfer (DDS)",r_fega:"Share sensitive data (FEGA)",r_repo:"Data repository",r_imaging:"Image analysis",r_genomics:"Genomics references",r_genomics_uppmax:"UPPMAX genomic resources",r_sens:"Sensitive-data compute/storage",r_storage:"General storage",r_serve:"SciLifeLab Serve",r_cloud:"Swedish Science Cloud",r_aiml:"AI / machine learning",r_small:"NAISS Small / Medium",r_large:"NAISS Large",r_eurohpc:"EuroHPC",r_training:"Training Hub",r_protocols:"Protocols",r_contact:"Talk to the Data Centre"};
+function reachable(id,acc,v){acc=acc||new Set();v=v||new Set();if(v.has(id))return acc;v.add(id);const n=NODES[id];if(n.type==="r"){acc.add(id);return acc;}(n.opts||[]).forEach(o=>reachable(o.next,acc,v));return acc;}
+function results_from(id){return [...reachable(id)];}
+const ARROW='<svg class="arw" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+const APPLY='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="margin-top:-1px"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+let current="start",hist=[],answered=[];
+const P=document.getElementById("sft-panel"),PATH=document.getElementById("sft-path"),NAV=document.getElementById("sft-nav"),CNT=document.getElementById("sft-cnt"),HINT=document.getElementById("sft-hint"),LIST=document.getElementById("sft-list");
+function choose(next,label){hist.push(current);if(label!==undefined)answered.push(label);current=next;render();}
+function jump(id){hist.push(current);answered.push("\u2192 "+SHORT[id]);current=id;render();}
+function back(){if(hist.length){current=hist.pop();answered.pop();render();}}
+function restart(){current="start";hist=[];answered=[];render();}
+function askCopy(email){document.getElementById("sft-modalEm").textContent=email;document.getElementById("sft-modalQ").textContent="Copy this email to your clipboard?";var btn=document.getElementById("sft-modalCopy");btn.textContent="Copy";btn.onclick=function(){doCopy(email,btn);};document.getElementById("sft-modal").classList.add("on");}
+function doCopy(email,btn){function done(ok){btn.textContent=ok?"Copied ✓":"Press ⌘/Ctrl+C";if(ok)setTimeout(closeModal,900);}function fb(){try{var t=document.createElement("textarea");t.value=email;t.style.position="fixed";t.style.opacity="0";document.body.appendChild(t);t.focus();t.select();var ok=document.execCommand("copy");document.body.removeChild(t);done(ok);}catch(e){done(false);}}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(email).then(function(){done(true);},fb);}else{fb();}}
+function closeModal(){document.getElementById("sft-modal").classList.remove("on");}
+function render(){
+  const n=NODES[current];
+  var SH=document.getElementById("sft-starthere");if(SH)SH.style.display=(current==="start")?"flex":"none";
+  PATH.innerHTML=(current==="start")?"":'<a class="minilink" target="_blank" href="'+GUIDE+'">RDM Guidelines</a><a class="minilink" target="_blank" href="'+DSW+'">Data Stewardship Wizard (DSW)</a>';
+  let h="";
+  if(n.type==="q"){h+='<div class="q">'+n.h+'</div><div class="opts">';n.opts.forEach(o=>h+='<button class="opt" onclick="SFT.choose(\''+o.next+'\',\''+o.label.replace(/'/g,"\\'")+'\')"><span>'+o.label+'</span>'+ARROW+'</button>');h+='</div>';}
+  else if(n.type==="info"){h+='<div class="info"><div class="q">'+n.h+'</div><p>'+n.p+'</p>';if(n.links)h+='<div class="cta">'+n.links.map(l=>'<a target="_blank" href="'+l.url+'">'+l.label+'</a>').join("")+'</div>';h+='</div><div class="opts" style="margin-top:14px">'+n.opts.map(o=>'<button class="opt" onclick="SFT.choose(\''+o.next+'\')"><span>'+o.label+'</span>'+ARROW+'</button>').join("")+'</div>';}
+  else{h+='<div class="result"><div class="top"><p class="kick">'+n.kick+'</p><h2>'+n.h+'</h2></div><div class="in">';if(n.p)h+='<p>'+n.p+'</p>';h+='<div class="svcs">'+n.services.map(s=>{const i='<div><div class="svc__t">'+s.name+'</div>'+(s.desc?'<div class="svc__d">'+s.desc+'</div>':'')+(s.apply?'<div class="svc__a">'+APPLY+s.apply+'</div>':'')+'</div>';if(s.url&&s.url.indexOf("mailto:")===0){return '<button class="svc" style="font:inherit;cursor:pointer;width:100%" onclick="SFT.askCopy(\''+s.url.slice(7)+'\')">'+i+ARROW+'</button>';}return s.url?'<a class="svc" target="_blank" href="'+s.url+'">'+i+ARROW+'</a>':'<div class="svc">'+i+'</div>';}).join("")+'</div>';if(n.note)h+='<div class="note">'+n.note+'</div>';h+='</div></div>';}
+  P.innerHTML=h;
+  NAV.innerHTML=(hist.length?'<button class="btn-t" onclick="SFT.back()">&larr; Back</button>':'')+(current!=="start"?'<button class="btn-t" onclick="SFT.restart()">Start over</button>':'');
+  const src=(n.type==="r"&&hist.length)?hist[hist.length-1]:current;
+  const ids=results_from(src).filter(x=>x!=="r_contact");
+  ids.push("r_contact");
+  CNT.textContent=ids.length;
+  HINT.textContent=(n.type==="r")?"You can switch to any alternative below, or go back.":(ids.length>1?"Narrowing as you answer. Click any to jump straight to it.":"One match left.");
+  LIST.innerHTML=ids.map(id=>{const r=NODES[id];const on=(id===current)?" on":"";let title,sub;if(r.services.length===1){title=r.services[0].name;sub=r.services[0].desc||"";}else{title=SHORT[id];sub=r.services.map(s=>s.name).join(" \u00b7 ");}return '<button class="cand'+on+'" onclick="SFT.jump(\''+id+'\')"><div class="ct">'+title+'</div><div class="cs">'+sub+'</div></button>';}).join("");
+}
+render();
+window.SFT={choose,jump,back,restart,askCopy,closeModal};
+})();
+</script>
+</div>

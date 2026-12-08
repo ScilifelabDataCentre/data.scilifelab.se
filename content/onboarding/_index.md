@@ -1,5 +1,5 @@
 ---
-title: Onboarding for Fellows
-description: SciLifeLab Data Centre looks forward to engaging, supporting, and collaborating with you and your research group.
+title: Information package for fellows
+description: Aimed at enabling new and existing fellows in accessing services and support from SciLifeLab.
 ---
 
