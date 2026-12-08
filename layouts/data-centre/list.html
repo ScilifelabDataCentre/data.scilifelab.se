@@ -62,12 +62,12 @@
   </div>
   {{ with $.Params.management_group }}
   <div class="mt-5 pt-4 border-top">
-    <h4 id="management-group-heading" class="h5 fw-normal mb-3">{{ .heading }}</h4>
+    <h3 id="management-group-heading" class="h2 mb-4">{{ .heading }}</h3>
     <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 gx-4 gy-3">
       {{ range .members }}
         <div class="col">
-          <p class="small fw-semibold mb-0">{{ .name }}</p>
-          {{ range .roles }}<p class="small text-muted mb-0">{{ . }}</p>{{ end }}
+          <p class="fw-semibold mb-0">{{ .name }}</p>
+          {{ range .roles }}<p class="text-muted mb-0">{{ . }}</p>{{ end }}
         </div>
       {{ end }}
     </div>
