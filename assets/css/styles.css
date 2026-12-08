@@ -80,6 +80,68 @@ h5 a:hover {
     rgba(17, 17, 26, 0.05) 0px 8px 32px;
 }
 
+/* Homepage hero: purple gradient with the illustration faded on top */
+.home-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 4.5rem 0 5rem;
+  color: #fff;
+  background-image: linear-gradient(135deg, #2b0f33, #491f53, #77577e);
+}
+
+.home-hero-image {
+  position: absolute;
+  inset: 0;
+  background: url('/img/illustrations/circle_zoomed.png') center / cover no-repeat;
+  opacity: 0.4;
+}
+
+.home-hero-content {
+  max-width: 52rem;
+}
+
+.home-hero-title {
+  font-size: clamp(2rem, 1.4rem + 2.2vw, 3rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  margin-bottom: 1.25rem;
+}
+
+.home-hero-lead {
+  max-width: 40rem;
+  font-size: 1.2rem;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 2.25rem;
+}
+
+.btn-hero {
+  font-weight: 700;
+  padding: 0.65rem 1.6rem;
+  box-shadow: rgba(0, 0, 0, 0.3) 0px 4px 12px;
+}
+
+.btn-hero:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
+@media (max-width: 767.98px) {
+  .home-hero {
+    padding: 3rem 0 3.5rem;
+  }
+
+  .home-hero-lead {
+    font-size: 1.1rem;
+    margin-bottom: 1.75rem;
+  }
+
+  .btn-hero {
+    padding: 0.55rem 1.15rem;
+  }
+}
+
 .navbar-nav.navbar-top .nav-link.active {
   color: #045c64;
   text-decoration: underline;
@@ -377,15 +439,6 @@ h5 a:hover {
   color: white;
 }
 
-/* Used for links in the banner header section */
-.banner-title-link {
-  color: white;
-}
-
-.banner-title-link:hover {
-  text-decoration: underline;
-  color: white;
-}
 /* Search */
 /* search results area */
 #search-results {
