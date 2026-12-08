@@ -7,7 +7,7 @@ aliases:
 
 ## Alternative metrics for research impact
 
-This resource is intended to help you to understand what altmetrics are, why they are important, how to make use of them, and to provide some advice on how to maximise your score. Click on the tabs below to go directly to the subject most of interest to you. There is no need to navigate through the information in a particular order. If you have any comments on this resource, or would like support with using alternative materics (altmetrics), click the button below.
+This resource is intended to help you to understand what altmetrics are, why they are important, how to make use of them, and to provide some advice on how to maximise your score. Click on the tabs below to go directly to the subject most of interest to you. There is no need to navigate through the information in a particular order. If you have any comments on this resource, or would like support with using alternative metrics (altmetrics), click the button below.
 
 <a href="/contact/" class="btn btn-aqua">Click for support</a>
 
@@ -60,7 +60,7 @@ Materials from several other resources and guides were used to compile this reso
 - [Altmetric.com description of altmetrics](https://www.altmetric.com/about-us/what-are-altmetrics/)
 - [Impactstory achievements](https://profiles.impactstory.org/about/achievements)
 - [Information about PlumX metrics](https://plumanalytics.com/learn/about-metrics/)
-- [KTH guide on communicating research](https://intra.kth.se/en/forskning/kommunikation/altmetri-sa-sprids-din-forskning-1.1037969)
+- [KTH guide on communicating research](https://intra.kth.se/en/forskning/genomslag-av-din-for/kommunikation/digitala-kanaler/altmetri-sa-sprids-din-forskning-1.1037969)
 - [Murdoch University library guide on alternative metrics](https://libguides.murdoch.edu.au/measure_research/alternative)
 - [University of Pittsburgh library altmetrics guide](https://pitt.libguides.com/altmetrics#:~:text=Altmetrics%20let%20us%20measure%20and,%2C%20and%20author%20H%2Dindex)
 - [University of Waterloo guide to altmetrics](https://subjectguides.uwaterloo.ca/c.php?g=695622&p=5174428)
@@ -82,7 +82,7 @@ Materials from several other resources and guides were used to compile this reso
 
 - **Societal impact:** Alternative metrics enable researchers to understand how their research is spread in society, and how it might be used outside of academia. This includes interest and use by the general public, government, policymakers, and industry.
 
-- **Reporting:** Alternative metrics are being included in the reporting by institutions/organisations (e.g. SciLifelab). For institutions/organisations, it can be important to show that their research is being rapidly disseminated in society. For example, to show that they are making a difference in emerging or relatively slow-growing areas of research.
+- **Reporting:** Alternative metrics are being included in the reporting by institutions/organisations (e.g. SciLifeLab). For institutions/organisations, it can be important to show that their research is being rapidly disseminated in society. For example, to show that they are making a difference in emerging or relatively slow-growing areas of research.
   <br><br>
 
 ### Points to be aware of when using altmetric data
@@ -126,7 +126,7 @@ Some factors to consider when choosing a platform for tracking research metrics:
 
 [Altmetric.com](https://www.altmetric.com) is primarily focused on tracking the online attention that research outputs receive, such as mentions on social media, news articles, and blogs. [Altmetric.com](https://www.altmetric.com) provides a donut-shaped visualisation that summarises the sources and volume of online attention received by a research output, as well as a numerical Altmetric Attention Score that reflects the overall level of attention received.
 
-- **How to access metrics:** [Altmetric.com](https://www.altmetric.com) provides a range of [freely accessible tools](https://www.altmetric.com/solutions/free-tools/) for general use. Among these tools is the [Altmetric Bookmarklet](https://www.altmetric.com/solutions/free-tools/bookmarklet/#), which enables the direct viewing of the altmetric score for any of your research outputs in your browser, if they have a persistent identifier. [Altmetric.com](https://www.altmetric.com) also offers a dedicated section designed for researchers, known as [Tools for Researchers](https://help.altmetric.com/support/solutions/6000139690). This segment offers various resources to aid researchers, including the ability to discover the score for a specific research output, integrate the [altmetric.com](https://www.altmetric.com) badge onto your personal page, and gain insight into best practices for describing altmetric scores. For institutions, the [Altmetric Explorer](https://www.altmetric.com/explorer/login) is available with a subscription, allowing researchers to delve into their comprehensive [altmetric.com](https://www.altmetric.com) score. Through this feature, you can discern where your research is drawing attention and explore strategies for potentially enhancing your score. To access the [Altmetric Explorer](https://www.altmetric.com/explorer/login), reach out to your institution's library for relevant information.
+- **How to access metrics:** [Altmetric.com](https://www.altmetric.com) provides a range of [freely accessible tools](https://www.altmetric.com/solutions/free-tools/) for general use. Among these tools is the [Altmetric Bookmarklet](https://www.altmetric.com/solutions/free-tools/bookmarklet/#), which enables the direct viewing of the altmetric score for any of your research outputs in your browser, if they have a persistent identifier. [Altmetric.com](https://www.altmetric.com) also offers a dedicated section designed for researchers, known as [Tools for Researchers](https://help.altmetric.com/en/categories/2062337-tools-for-researchers). This segment offers various resources to aid researchers, including the ability to discover the score for a specific research output, integrate the [altmetric.com](https://www.altmetric.com) badge onto your personal page, and gain insight into best practices for describing altmetric scores. For institutions, the [Altmetric Explorer](https://www.altmetric.com/explorer/login) is available with a subscription, allowing researchers to delve into their comprehensive [altmetric.com](https://www.altmetric.com) score. Through this feature, you can discern where your research is drawing attention and explore strategies for potentially enhancing your score. To access the [Altmetric Explorer](https://www.altmetric.com/explorer/login), reach out to your institution's library for relevant information.
 
 #### PlumX
 
@@ -159,7 +159,7 @@ By working actively with alternative metrics as a tool, researchers can enhance 
 
 - **Make your resources easily shareable:** Research outputs extend beyond publications. They could also include, for example, data and promotional materials, like videos, presentation slides, and posters. By making these resources easily shareable and trackable by alternative metrics providers (e.g. by obtaining a unique identifier, like a DOI), you can significantly increase the dissemination of your work with minimal effort. A straightforward way to achieve this is by uploading these additional outputs to a general repository (e.g [SciLifeLab Data Repository](https://figshare.scilifelab.se)) and subsequently promoting them in social media.
 
-- **Write lay summaries:** One effective strategy to garner more attention is by providing a lay or popular science summary of your work. A convenient approach could involve collaborating with the [SciLifeLab Data Platform](https://data.scilifelab.se) to transform your work into a data highlight. These highlights can either be authored by the SciLifeLab Data Platform team or by you/your team.
+- **Write lay summaries:** One effective strategy to garner more attention is by providing a lay or popular science summary of your work.
 
 - **Embrace open access:** Sharing your work becomes more seamless when it's openly accessible. Aligning with FAIR and open science principles while publishing will likely optimise your alternative metrics score. For detailed practices, you can refer to resources like the [SciLifeLab Research Data Management Guidelines](https://data-guidelines.scilifelab.se).
 

@@ -17,7 +17,7 @@ Genomic erosion indices are only weakly correlated with current population sizes
 
 In a recent publication in _BMC Bioinformatics_, Kutschera, Kierczak, van der Valk, and colleagues from SciLifeLab, Uppsala University, Stockholm University, the Swedish Museum of Natural History, and the Centre for Palaeogenetics presented the **GenErode** pipeline. It is a highly flexible, scalable, and modular bioinformatics pipeline that can compare patterns of genomic erosion using genomic data from samples from different time periods.
 
-> "What is so special about the **GenErode** pipeline is that it can process and analyse whole-genome re-sequencing data from ancient, historical and modern samples at the same time”, says first author [Verena Kutschera](https://nbis.se/about/staff/verena-kutschera/) from [NBIS](https://nbis.se). “This makes it possible to estimate genomic erosion over time.”.
+> "What is so special about the **GenErode** pipeline is that it can process and analyse whole-genome re-sequencing data from ancient, historical and modern samples at the same time”, says first author [Verena Kutschera](https://orcid.org/0000-0002-8930-534X) from [NBIS](https://nbis.se). “This makes it possible to estimate genomic erosion over time.”.
 
 In brief, **GenErode** maps sequencing data to a reference genome assembly. It then performs variant calling and runs different downstream analyses to estimate a number of genomic erosion indices. The data is processed according to the characteristics of each data type (ancient/historical, modern). Quality checks and filtering are performed in all data processing steps, and a report with run settings and results is produced for each pipeline run. The pipeline can also run optional steps, such as subsampling a proportion of reads to achieve a similar average depth across samples, or assessing the presence of non-endogenous reads in the data by mapping historical/ancient data to mitochondrial genomes from different species.
 
@@ -38,10 +38,11 @@ This work involves multiple researchers affiliated with SciLifeLab, including a 
 The **GenErode** pipeline was written in Snakemake and Python3. It uses Conda and Singularity containers to achieve reproducibility on high-performance compute clusters. It is possible to run the pipeline on Linux systems, such as high-performance computing (HPC) clusters.
 
 - In adherence with Open Science, the researchers have made the source code freely available on [GitHub](https://github.com/NBISweden/GenErode).
-- The Sumatran rhinoceros test dataset is available in the [Scilifelab Data Repository](https://doi.org/10.17044/scilifelab.19248172), and it can be used to test the GenErode pipeline.
+- The Sumatran rhinoceros test dataset is available in the [SciLifeLab Data Repository](https://doi.org/10.17044/scilifelab.19248172), and it can be used to test the GenErode pipeline.
 
 #### Article
 
+<!-- cspell:disable-next-line -->
 Kutschera, V. E., Kierczak, M., van der Valk, T., von Seth, J., Dussex, N., Lord, E., Dehasque, M., Stanton, D. W. G., Emami Khoonsari, P., Nystedt, B., Dalén, L., Díez-del-Molino, D. (2022) GenErode: a bioinformatics pipeline to investigate genome erosion in endangered and extinct species. _BMC Bioinformatics 23_, 228. [10.1038/s41467-022-28865-w](https://doi.org/10.1186/s12859-022-04757-0)
 
 #### Funding

@@ -1,5 +1,5 @@
 ---
-title: ‘SubCellBarCode’ – a subcellular proteome resource and analysis pipeline now available on the Data Platform
+title: ‘SubCellBarCode’ – a subcellular proteome resource and analysis pipeline now available on SciLifeLab Data Platform
 date: 2022-09-29
 summary: The SubCellBarCode project focusses on determining the subcellular localisation of proteins. We explore two major publications produced by the project in detail as well as the resources openly shared from it. 
 banner: /highlights/subcellbarcode2.png
@@ -21,7 +21,7 @@ The same research group have recently published a Nature Protocols paper describ
 
 In summary, the team behind the SubCellBarCode project have shown that their pipeline is simple, yet robust. A major advantage compared to previous methods used in this area is that all steps, from starting with cell harvest to finished classification output, can be performed within 1-2 weeks.
 
-All of the data, code, protocols and additional resources produced by the SubCellBarCode project have now been aggregated on the SciLifeLab Data Platform as a service page. Please see the [SubCellBarCode service page](/subcellbarcode/) for more. It is hoped that this will further encourage a more widespread adoption of this pipeline throughout broader scientific community. The dedicated area on the SciLifeLab Data Platform will not be static, as it will be continuously updated with new developments from the project.
+All of the data, code, protocols and additional resources produced by the SubCellBarCode project have now been aggregated on the [SubCellBarCode service page](/subcellbarcode/). It is hoped that this will further encourage a more widespread adoption of this pipeline throughout broader scientific community. The hope is that the page will be continuously updated.
 
 #### Data and Code
 
@@ -29,8 +29,10 @@ Information about all of the data, code, and other resources related to the SubC
 
 #### Articles
 
+<!-- cspell:disable-next-line -->
 Orre, L. M., Vesterlund, M., Pan, Y., Arslan, T., Zhu, Y., Woodbridge, A. F., Frings, O., Fredlund, E., Lehtiö, J. (2019). SubCellBarCode: proteome-wide mapping of protein localization and relocalization. *Molecular Cell 73*, P166-182.E7. [https://doi.org/10.1016/j.molcel.2018.11.035](https://doi.org/10.1016/j.molcel.2018.11.035).
 
+<!-- cspell:disable-next-line -->
 Arslan, T., Pan, Y., Mermelekas, G., Vesterlund, M., Orre, L. M., Lehtiö, J. (2022). SubCellBarCode: integrated workflow for robust spatial proteomics by mass spectrometry. *Nature Protocols 17*, 1832-1867. [https://doi.org/10.1038/s41596-022-00699-2](https://doi.org/10.1038/s41596-022-00699-2).
 
 #### Funding
