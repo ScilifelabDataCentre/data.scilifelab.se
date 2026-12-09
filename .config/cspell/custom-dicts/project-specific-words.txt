@@ -50,6 +50,8 @@ InParanoiDB
 inparanoidb
 kcat
 labelledby
+linkchecker
+linkcheckerrc
 lipidomics
 LoqusDB
 markdownify
@@ -100,6 +102,7 @@ sedaDNA
 Seqera
 Snakemake
 spatiotemporally
+SUBSEP
 subtomogram
 subtomograms
 Tetralith
