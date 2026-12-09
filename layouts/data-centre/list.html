@@ -1,0 +1,88 @@
+{{/* cspell:ignore errorf */}}
+{{ define "main" }}
+{{ with .Params.key_section }}
+<section class="mt-4 mb-5 pb-2" id="key-section" aria-labelledby="key-section-heading">
+  <h3 id="key-section-heading" class="h2 mb-3">{{ .heading }}</h3>
+  {{ range .paragraphs }}
+    <p>{{ . }}</p>
+  {{ end }}
+  <div class="d-flex flex-wrap gap-3 mt-4">
+    {{ range .buttons }}
+      <a class="btn btn-aqua" href="{{ .url }}">{{ .label }}</a>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
+{{ with .Params.key_services }}
+<section class="my-5 py-2" id="key-services" aria-labelledby="key-services-heading">
+  <div class="row mb-2">
+    <div class="col">
+      <h3 id="key-services-heading" class="h2">{{ .heading }}</h3>
+    </div>
+    <div class="col mt-2 fs-6 text-end">
+      <a href="{{ .all_services.url }}">{{ .all_services.label }} <i class="bi bi-arrow-right-square-fill"></i></a>
+    </div>
+  </div>
+  <p class="mb-4">{{ .note }}</p>
+  <div class="row row-cols-1 row-cols-lg-2 gx-4 gy-5 gy-lg-4">
+    {{ range $name := .services }}
+      {{ $service := "" }}
+      {{ range hugo.Data.services }}{{ if eq .name $name }}{{ $service = . }}{{ end }}{{ end }}
+      {{ if not $service }}{{ errorf "data-centre: key service %q not found in data/services.json" $name }}{{ end }}
+      <div class="col d-flex">
+        <div class="bg-light rounded p-3 w-100 shadow-sm">
+          <div class="row g-2 g-md-3">
+            <div class="col-md-5 order-2 order-md-1 d-flex align-items-center">
+              <img class="w-100 rounded" src="{{ with $service.thumbnail }}{{ . }}{{ else }}/img/service_thumbnails/scilifelab.jpg{{ end }}" alt="{{ $service.name }}" loading="lazy">
+            </div>
+            <div class="col-md-7 order-1 order-md-2 d-flex flex-column">
+              <h4 class="h5 fw-bold">{{ $service.name }}</h4>
+              <p class="small mb-2">{{ $service.description }}</p>
+              <div class="d-none d-md-flex flex-wrap gap-2 mt-auto">{{ partial "key_service_buttons.html" $service }}</div>
+            </div>
+            <div class="col-12 order-3 d-grid d-md-none gap-2">{{ partial "key_service_buttons.html" $service }}</div>
+          </div>
+        </div>
+      </div>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
+{{ with .Params.operational_areas }}
+<section class="my-5 py-2" id="operational-areas" aria-labelledby="operational-areas-heading">
+  <h3 id="operational-areas-heading" class="h2 mb-2">{{ .heading }}</h3>
+  <p class="mb-4">{{ .note }}</p>
+  <div class="row row-cols-1 row-cols-lg-3 gx-4 gy-5">
+    {{ range .areas }}
+      <div class="col">
+        <h4 class="h5 fw-bold">{{ .name }}</h4>
+        <p class="small mb-0">{{ .description }}</p>
+      </div>
+    {{ end }}
+  </div>
+  {{ with $.Params.management_group }}
+  <div class="mt-5 pt-4 border-top">
+    <h3 id="management-group-heading" class="h2 mb-4">{{ .heading }}</h3>
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 gx-4 gy-3">
+      {{ range .members }}
+        <div class="col">
+          <p class="fw-semibold mb-0">{{ .name }}</p>
+          {{ range .roles }}<p class="text-muted mb-0">{{ . }}</p>{{ end }}
+        </div>
+      {{ end }}
+    </div>
+    {{ with .contact }}
+    <p class="small mt-4 mb-0">
+      <b>Contact us:</b> <a href="mailto:{{ .email }}">{{ .email }}</a>
+      <br>
+      <b>Follow us:</b>
+      <a target="_blank" href="{{ .linkedin }}" aria-label="Data Centre on LinkedIn">
+        <i class="bi bi-linkedin"></i>
+      </a>
+    </p>
+    {{ end }}
+  </div>
+  {{ end }}
+</section>
+{{ end }}
+{{ end }}

@@ -20,6 +20,7 @@ Bendes
 Bente
 Bergfeldt
 Billker
+Björkdahl
 Bogdana
 Burgarella
 Burki
@@ -47,6 +48,7 @@ Knöppel
 Kochari
 Koellinger
 Kotliar
+Kultima
 Lawniczak
 Lawski
 Lehtiö
@@ -75,6 +77,7 @@ Senthilkumar
 Skłodowska
 Sonnhammer
 Spjuth
+Springfeldt
 Suné
 Tanmoy
 Tewatia
