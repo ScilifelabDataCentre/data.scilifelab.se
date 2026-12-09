@@ -1,42 +1,48 @@
-# Run htmltest to check for broken external links
-# Scheduled for every first Wednesday of the month
+# This action uses the `linkchecker` tool to check for broken links
+# on all pages listed on https://data.scilifelab.se/sitemap.xml
+#
+# This workflow is scheduled to run every week.
+# It can also be run manually from the Actions tab in GitHub.
 
-name: Check broken links (htmltest)
+---
+name: Link Checker
+
 on:
   workflow_dispatch:
   schedule:
-    - cron: '15 8 1-7 * 3'
+    - cron: '15 6 * * MON'
 
 jobs:
-  htmltest:
+  test:
+    name: Link Checker
     runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
     steps:
-      - name: Check out the repo
-        uses: actions/checkout@v7
+      - name: Checkout the repo
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
-      # Use the same Hugo version as the Dockerfile so the checked site matches the deployed one
-      - name: Get Hugo version from Dockerfile
-        id: hugo
-        run: echo "version=$(grep -oP 'ARG HUGO_VERSION="\K[^"]+' Dockerfiles/Dockerfile)" >> "$GITHUB_OUTPUT"
+      - name: Install uv
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
 
-      - name: Set up Hugo
-        uses: peaceiris/actions-hugo@v3
-        with:
-          hugo-version: ${{ steps.hugo.outputs.version }}
-          
-      - name: Run Hugo
-        run: hugo -d dist
-      
-      - name: Test HTML
-        continue-on-error: true
-        uses: wjdp/htmltest-action@master
-        with:
-          path: dist
-          config: .github/htmltest-config.yml
-      
-      - name: Archive htmltest results
-        uses: actions/upload-artifact@v7
-        with:
-          name: htmltest-report
-          path: tmp/.htmltest/htmltest.log
-          retention-days: 7
+      - name: Install LinkChecker
+        run: uv tool install linkchecker==10.6.0
+
+      # Exit 1 means links failed (including 401/403)
+      # We don't fail on exit 0 or 1. generate_summary.sh will decide whether to mark job as failed
+      # Exit 2 etc... (e.g. step crashed) will fail here though.
+      - name: Run linkchecker
+        run: |
+          linkchecker \
+            --config ${GITHUB_WORKSPACE}/.github/linkchecker/linkcheckerrc \
+            https://data.scilifelab.se/sitemap.xml \
+            || [ $? -eq 1 ]
+
+      - name: Generate LinkChecker summary
+        if: always()
+        run: |
+          bash \
+            "${GITHUB_WORKSPACE}/.github/linkchecker/generate_summary.sh" \
+            linkchecker-results.csv \
+            >> "$GITHUB_STEP_SUMMARY"
