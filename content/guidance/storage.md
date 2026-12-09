@@ -74,8 +74,6 @@ The FAIR Storage page provides current information about available resources, el
 
 The [European Open Science Cloud (EOSC)](https://eosc.eu/) facilitates access to digital services and research infrastructure across Europe. EOSC-related services may offer storage, data sharing, and other capabilities for research projects. However, eligibility requirements, funding models, storage capacity, access conditions, and data protection provisions vary between services. For further information please see the [EOSC website](https://eosc.eu/) and check the conditions of each individual service before applying. Note, make sure the service you choose will meets the confidentiality and information security requirements for your research data.
 
-<!Need to add image!>
-
 Storage for active research and long-term preservation are not necessarily the same thing. A service designed for high-performance data analysis may not be suitable for permanent preservation. Similarly, a repository designed for publishing datasets may not be suitable for storing large volumes of working data that need to be accessed frequently.
 
 For guidance on managing research data throughout the research lifecycle, see the [SciLifeLab Research Data Management Guidelines](https://data-guidelines.scilifelab.se/).
