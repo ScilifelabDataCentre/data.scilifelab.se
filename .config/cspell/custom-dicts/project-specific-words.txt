@@ -20,6 +20,8 @@ blobserver
 Calu-3
 Chanjo
 choanoflagellates
+CoARA
+coara
 coevolving
 crizotinib
 Cutadapt
