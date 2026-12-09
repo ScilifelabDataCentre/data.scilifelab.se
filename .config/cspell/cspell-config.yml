@@ -347,6 +347,28 @@ overrides:
       - "Services catalog" # cspell:disable-line
 
   - filename:
+      - "**/layouts/partials/service_finder_tool.html"
+      - "**/layouts/shortcodes/servicefinder-map.html"
+    words:
+      # CSS class names
+      - svcs # cspell:disable-line
+      - btns # cspell:disable-line
+      - minilink # cspell:disable-line
+      # Service finder question/result IDs
+      - qmain # cspell:disable-line
+      - qanalyse # cspell:disable-line
+      - qshare # cspell:disable-line
+      - qgen # cspell:disable-line
+      - qgenkind # cspell:disable-line
+      - qpublish # cspell:disable-line
+      - uppmax # cspell:disable-line
+      - aiml # cspell:disable-line
+      - eurohpc # cspell:disable-line
+    ignoreRegExpList:
+      - '/\bcolor(?=:)/g' # CSS properties in <style> blocks # cspell:disable-line
+      - '/\brole="dialog"/g' # ARIA role value # cspell:disable-line
+
+  - filename:
       - "**/content/highlights/mettl3_localisation.md" # cspell:disable-line
       - "**/content/news/2023-06-01.md" # cspell:disable-line
     words:
