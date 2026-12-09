@@ -14,7 +14,7 @@ Storage requirements vary depending on the type and volume of data, how frequent
 
 If you know of additional storage resources that should be included on this page, please [contact us](/contact/).
 
-Information about computing resources for data analysis and hosting services is available on the [accessing compute resources page]((/services/e-infrastructure/)).
+Information about computing resources for data analysis and hosting services is available on the [accessing compute resources page](/services/e-infrastructure/).
 
 ### Resources at your University
 
@@ -66,7 +66,7 @@ Always check the current call for deadlines, eligibility requirements, and resou
 
 ### SciLifeLab FAIR Storage
 
-[SciLifeLab FAIR Storage](/services/fairstorage/) provides storage and data-sharing resources for of non-sensitive data in research projects that contribute to knowledge and discovery in data-driven life science in Sweden. The storage is funded through the SciLifeLab & Wallenberg National Program for Data-Driven Life Science (DDLS Program) and managed by SciLifeLab Data Centre. Its purpose is to support research data sharing in accordance with the FAIR principles: Findable, Accessible, Interoperable, and Reusable. The service is particularly relevant for research projects that need to make data available for sharing and reuse, rather than solely for temporary storage during data analysis.
+[SciLifeLab FAIR Storage](/services/fairstorage/) provides storage and data-sharing resources for non-sensitive data in research projects that contribute to knowledge and discovery in data-driven life science in Sweden. The storage is funded through the SciLifeLab & Wallenberg National Program for Data-Driven Life Science (DDLS Program) and managed by SciLifeLab Data Centre. Its purpose is to support research data sharing in accordance with the FAIR principles: Findable, Accessible, Interoperable, and Reusable. The service is particularly relevant for research projects that need to make data available for sharing and reuse, rather than solely for temporary storage during data analysis.
 
 The FAIR Storage page provides current information about available resources, eligibility requirements, application procedures, and the documentation needed to apply for and use the service. Applications are submitted through [SUPR](https://supr.naiss.se/). The annual FAIR Storage call closes on 31 December. Please see the service website for current application requirements and further information.
 

@@ -300,13 +300,6 @@ h5 a:hover {
   background-color: #4c979f;
 }
 
-.btn-teal,
-.btn-teal:hover,
-.btn-teal:active {
-  color: #FFFFF;
-  background-color: #045c64;
-}
-
 /* Badges */
 
 .event-date {
