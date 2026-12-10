@@ -2395,7 +2395,7 @@
     ],
     "name": "Registers in Sweden",
     "description": "A list of Swedish registry-based data sources, maintained by the Swedish Research Council. Users can link data from multiple registers, including healthcare records, biobanks, and research data.",
-    "url": "https://www.registerforskning.se/en/registers-in-sweden/",
+    "url": "https://rut.registerforskning.se/metadatakatalog/register/",
     "thumbnail": "/img/data_sources_thumbs/VR.png",
     "data": [
       "Clinical",
