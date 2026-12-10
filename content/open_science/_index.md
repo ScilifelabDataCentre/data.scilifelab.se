@@ -39,6 +39,12 @@ SciLifeLab can further improve the quality and reliability of the scientific out
 By engaging with Open Science principles, we ensure that publicly funded research is accessible to the wider community, amplifying our
 global impact, accelerating innovation and maximising scientific progress and societal benefit.
 
+_Explore more Open Science resources_
+
+- [National guidelines for promoting Open Science (English)](https://www.kb.se/samverkan-och-utveckling/nytt-fran-kb/nyheter-samverkan-och-utveckling/2024-08-27-national-guidelines-for-open-science---now-in-english.html )
+- [National guidelines for promoting Open Science (Swedish)](https://www.kb.se/samverkan-och-utveckling/nationella-riktlinjer-for-oppen-vetenskap/om-oppen-vetenskap.html) 
+- [UNESCO Open Science Recommendations](https://www.unesco.org/en/open-science/about)
+
 ### Contact us about Open Science
 
 Members of the SciLifeLab Slack workspace can join the [#open-science](https://scilifelab.slack.com/archives/C08RYLFQ98R) channel.

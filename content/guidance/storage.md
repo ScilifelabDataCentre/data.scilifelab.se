@@ -8,70 +8,86 @@ aliases:
 
 ## Storage resources available for researchers in Sweden
 
-This page is intended to inform researchers in Sweden about the storage resources available to them and how to apply for access. If you are aware of resources not listed here, please [get in touch](/contact/).
+This page provides an overview of the storage resources available to researchers in Sweden, describes what the different resources are intended for, and explains how to apply for access.
 
-Information about [compute resources available to researchers based in Sweden](/services/e-infrastructure/) is available separately on this site. On that page, we focus more on resources related to analysis and hosting.
+Storage requirements vary depending on the type and volume of data, how frequently the data need to be accessed, whether they need to be processed or shared, and whether they contain sensitive or confidential information. Before choosing a service, you should check its security classification, access conditions, backup procedures, costs, and provisions for long-term preservation.
 
-Individuals representing multiple compute and storage resources held an event on the 8th September 2023 in order to provide more information to the community. The recording of this event is available on [Youtube](https://www.youtube.com/watch?v=SJoT5FYBomY) and the [SciLifeLab Data Repository](https://doi.org/10.17044/scilifelab.24106152.v2).
+If you know of additional storage resources that should be included on this page, please [contact us](/contact/).
+
+Information about computing resources for data analysis and hosting services is available on the [accessing compute resources page](/services/e-infrastructure/).
 
 ### Resources at your University
 
-Most of the resources described on this page are national and do not require that individuals have a given affiliation in order to make use of the resources. However, this is not true for resources available at a given university. Universities often have storage resources that are available for use by their researchers. It is possible that the easiest way for you to gain access to storage resources is by applying to access those at your university. The IT department of your university should be able to provide information about the resources available and how to access them. Below are links to information about the storage resources at some universities (please note that these external links are maintained at the discretion of the information provider):
+Your university may provide storage services that are available to its researchers. These may be the simplest option for everyday research data management, including storage of data from active projects, collaboration, and, in some cases, secure storage and long-term preservation.
 
-- [Chalmers](https://www.chalmers.se/en/research/infrastructure/ecommons/storage-and-data-management/)
+Contact your university's IT department or research data support service to find out which resources are available, what they cost, and how to apply for access. The most suitable solution will depend on your data and research needs.
 
-- [Gothenburg University (GU)](https://www.medarbetarportalen.gu.se/service-stod/hantering-av-forskningsdata/steg-3-lagra-forskningsdata/?languageId=100001&skipSSOCheck=true&referer=https%3A%2F%2Fwww.google.com%2F)
+The following links provide information about research data management and storage at Swedish universities:
 
-- [Karolinska Institutet (KI)](https://staff.ki.se/guidelines-for-research-documentation-and-data-management)
+- [Chalmers University of Technology](https://www.chalmers.se/en/research/infrastructure/ecommons/storage-and-data-management/data-storage/) – storage for active research projects, preservation, and other data management needs.
+- [University of Gothenburg (GU)](https://www.gu.se/en/research) – research support and information about research data.
+- [Karolinska Institutet (KI)](https://staff.ki.se/research-support/research-data-management/about-research-data-office-rdo) – Research Data Office and support for research data management.
+- [KTH Royal Institute of Technology (KTH)](https://www.kth.se/en/biblioteket/publicera-analysera/hantera-forskningsdata/) – guidance on collecting, storing, analysing, sharing, publishing, and archiving research data.
+- [Lund University (LU)](https://www.lunduniversity.lu.se/research) – information about research and research support.
+- [Linköping University (LiU)](https://liu.se/en/research) – information about research and research support.
+- [Stockholm University (SU)](https://www.su.se/english/research) – information about research and research support.
+- [Uppsala University (UU)](https://www.uu.se/en/staff/gateway/research/research-data/store-data-and-collaborate/data-storage) – storage options for active research data, collaboration, and sensitive data.
+- [Umeå University (UmU)](https://www.umu.se/en/research/) – information about research and research support.
 
-- [KTH Royal Institute of Technology (KTH)](https://www.kth.se/en/biblioteket/publicera-analysera/hantera-forskningsdata/samla-lagra-och-analysera-1.1380800)
-
-- [Lund University (LU)](https://www.staff.lu.se/research-and-education/research-support/support-research-process/research-data-management)
-
-- [Linköping University (LiU)](https://ep.liu.se/en/datamanagement.aspx)
-
-- [Stockholm University (SU)](https://medarbetare.su.se/en/research/your-research/research-data)
-
-- [Uppsala University (UU)](https://www.uu.se/en/staff/gateway/research/research-data/store-data-and-collaborate/data-storage)
-
-- [Umeå University (UmU)](https://www.umu.se/en/researcher/plan-and-implement/manage-research-data/)
+These links are intended as starting points. Availability, eligibility requirements, costs, and application procedures may differ between universities and services.
 
 ### National Academic Infrastructure for Supercomputing in Sweden (NAISS)
 
-NAISS is the successor to the Swedish National Infrastructure for Computing (SNIC), and it provides multiple storage resources. For example, [NAISS Compute resources](/services/e-infrastructure/#national-academic-infrastructure-for-supercomputing-in-sweden-naiss) are associated with high-performance centre storage. This storage is intended for use with data that are a part of active compute projects. Other storage resources include Swestore and The Swedish Science Cloud. Swestore is a storage infrastructure that uses dCache. It is geographically distributed, comprising of resources in Umeå, Linköping, Gothenburg, and Lund. Historically, Swestore required certificates for access, but this requirement has been relaxed in recent years to make it easier to use. The Swedish Science Cloud offers S3-based storage in conjunction with cloud services.
+[NAISS](https://www.naiss.se/) provides and coordinates national computing and storage resources for research at Swedish universities and eligible research institutions. Access to these resources is generally granted through application rounds and resource allocations.
 
-Applications to use the NAISS resources should be submitted through the [Swedish User and Project Repository (SUPR) Portal](https://supr.naiss.se/). Instructions for how to do this are provided in the [Applying for resources via the SUPR Portal](#applying-for-resources-via-the-supr-portal) section below.
+NAISS resources serve different purposes and include storage for active research projects, storage associated with high-performance computing (HPC), cloud infrastructure, and environments for handling sensitive data.
 
-### SciLifeLab Data Platform
+More information is available in the [NAISS resource overview](https://www.naiss.se/resources/) and the [NAISS user documentation](https://user.naiss.se/).
 
-SciLifeLab will provide access to storage resources at multiple locations across Sweden. These resources are funded by the [SciLifeLab & Wallenberg National Program for Data-Driven Life Science (DDLS Program)](https://www.scilifelab.se/data-driven/). For information about the storage resources that are currently available, please see the [SciLifeLab FAIR Storage page](/services/fairstorage/). On that page, we provide all of the documents and guidelines you'd need to apply for and use this service.
+Consider the following when choosing a resource:
 
-### The European Open Science Cloud
+- Storage associated with HPC: suitable for data actively used in computationally intensive research projects. Storage capacity, performance, and retention conditions vary between resources.
+- Swestore: a former national research data storage infrastructure based on dCache. Check the current NAISS catalogue for information about its status and any successor services before planning a new project around it.
+- Swedish Science Cloud (SSC): a former geographically distributed cloud infrastructure. Check the current NAISS catalogue for information about available cloud services and their status.
 
-Information about EOSC storage services can be found in the [EOSC Portal](https://open-science-cloud.ec.europa.eu/). The conditions for access and funding models differ across EOSC storage services, so users are encouraged to check these before applying for access.
+### Applying for NAISS resources
 
-## Applying for resources via the SUPR Portal
+Applications are managed through the [Swedish User and Project Repository (SUPR)](https://supr.naiss.se/). Since 2026, NAISS has used a unified application structure. Where appropriate, researchers can request computing, storage, cloud, and sensitive-data resources within the same proposal, rather than applying through separate computing and storage application rounds.
 
-The [Swedish User and Project Repository (SUPR) Portal](https://supr.naiss.se/) can be used to apply for access to storage resources, including those at NAISS and the SciLifeLab Data Platform.
+To apply:
 
-In order to make an application, users must first register as a new user by selecting ‘Register New Person’ (see below).
+1. Read the [NAISS resource allocation instructions](https://user.naiss.se/allocations/) and identify the application round that best matches your needs.
+2. Sign in to [SUPR](https://supr.naiss.se/) or register if you are a new user.
+3. Create a proposal for the relevant application round. Describe your research, data, resource requirements, and intended use.
+4. Submit the proposal for evaluation. The evaluation process depends on the application round and the scale and nature of the requested resources.
+5. Once resources have been allocated, follow the instructions for obtaining access to the assigned resource.
 
- <figure class="my-3 figure w-100 text-center">
-  <img src="/img/misc/SUPR_login.png" class="figure-img img-fluid img-adaptive"
-       alt="Swedish User and Project Repository website screenshot">
-  <figcaption class="figure-caption">A screenshot from the SUPR login page.</figcaption>
-</figure>
+Always check the current call for deadlines, eligibility requirements, and resource-specific instructions. Some resources have additional requirements for sensitive data or particular research activities.
 
-After registering, you have to apply for a project. To do this, select 'Rounds', then 'Storage Rounds', and then choose an option most applicable to you.
+### SciLifeLab FAIR Storage
 
-Your application will then be evaluated. Smaller projects are evaluated on a technical basis, whilst larger projects also include a scientific evaluation.
+[SciLifeLab FAIR Storage](/services/fairstorage/) provides storage and data-sharing resources for non-sensitive data in research projects that contribute to knowledge and discovery in data-driven life science in Sweden. The storage is funded through the SciLifeLab & Wallenberg National Program for Data-Driven Life Science (DDLS Program) and managed by SciLifeLab Data Centre. Its purpose is to support research data sharing in accordance with the FAIR principles: Findable, Accessible, Interoperable, and Reusable. The service is particularly relevant for research projects that need to make data available for sharing and reuse, rather than solely for temporary storage during data analysis.
 
-When your application for resources is approved, you will need to apply for a user account on the compute resource to which your project has been assigned.
+The FAIR Storage page provides current information about available resources, eligibility requirements, application procedures, and the documentation needed to apply for and use the service. Applications are submitted through [SUPR](https://supr.naiss.se/). The annual FAIR Storage call closes on 31 December. Please see the service website for current application requirements and further information.
 
-<figure class="my-3 figure w-100 text-center">
-  <img src="/img/misc/NAISS_workflow.png" class="figure-img img-fluid img-adaptive"
-       alt="National Academic Infrastructure for Supercomputing in Sweden workflow">
-  <figcaption class="figure-caption">A summary of the workflow on the SUPR Portal, courtesy of NAISS.</figcaption>
-</figure>
+### European Open Science Cloud (EOSC)
 
-For further information please refer to the [NAISS instruction pages](https://www.naiss.se).
+The [European Open Science Cloud (EOSC)](https://eosc.eu/) facilitates access to digital services and research infrastructure across Europe. EOSC-related services may offer storage, data sharing, and other capabilities for research projects. However, eligibility requirements, funding models, storage capacity, access conditions, and data protection provisions vary between services. For further information please see the [EOSC website](https://eosc.eu/) and check the conditions of each individual service before applying. Note, make sure the service you choose will meets the confidentiality and information security requirements for your research data.
+
+Storage for active research and long-term preservation are not necessarily the same thing. A service designed for high-performance data analysis may not be suitable for permanent preservation. Similarly, a repository designed for publishing datasets may not be suitable for storing large volumes of working data that need to be accessed frequently.
+
+For guidance on managing research data throughout the research lifecycle, see the [SciLifeLab Research Data Management Guidelines](https://data-guidelines.scilifelab.se/).
+
+### Further information
+
+For more information about national research data services and support, see:
+
+- [SciLifeLab Data Centre](https://data.scilifelab.se/) – data services, infrastructure, and support for life science research.
+
+- [NAISS](https://www.naiss.se/) – national computing and storage resources.
+
+- [Swedish National Data Service (SND)](https://snd.se/en) – support for making research data accessible, preserving data, and enabling reuse.
+
+- [Researchdata.se](https://www.researchdata.se/) – guidance on research data management and sharing in Sweden.
+
+If you have suggestions for additional resources or would like to report errors on this page, please [contact us](/contact/).
