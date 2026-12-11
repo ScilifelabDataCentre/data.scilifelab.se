@@ -1,8 +1,8 @@
 baseURL: "https://data.scilifelab.se/"
 languageCode: "en-us"
+title: "SciLifeLab Data Services Portal"
 buildFuture: true
 params:
-  title: "SciLifeLab Data Services Portal"
   description: "Get informed about Data Services from SciLifeLab"
   images:
     - https://data.scilifelab.se/img/logos/data_services_social_media.png
