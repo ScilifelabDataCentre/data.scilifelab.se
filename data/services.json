@@ -315,18 +315,21 @@
       "Everyone"
     ],
     "search_tags": [ 
-      "GeneSNAKE tutorial",
+      "GeneSNAKE",
       "Gene regulatory network inference",
       "Benchmarking tools",
       "MATLAB",
       "Git",
       "Bitbucket",
       "Simulation",
-      "Experiment design",
+      "Experimental design",
       "Installation guide",
       "Tool",
-      "SciLifeLab",
-      "Data Centre"
+      "experimental perturbation",
+      "perturbation",
+      "gene network",
+      "ordinary differential equation",
+      "time series"
     ],
     "name": "GeneSNAKE",
     "description": "GeneSNAKE is a Python-based toolbox for gene regulatory network (GRN) simulation and benchmarking.",
