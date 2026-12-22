@@ -15,7 +15,7 @@ RUN wget --quiet "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VER
     hugo -d /target -e "${HUGO_ENV_ARG}"
 
 # Serve the generated html using nginx
-FROM nginx/nginx-unprivileged:stable-alpine@sha256:4d4a6da0f8f556d28219a23cf9560936a6c340575989adb5446e56847bf74829
+FROM nginx/nginx-unprivileged:stable-alpine@sha256:b21a4fb0c5ab736b3f6f6f268d1b99880a1e5b3d45bab58791280ec317aaa25d
 COPY Dockerfiles/site.conf /etc/nginx/conf.d/default.conf
 COPY --from=build /target /usr/share/nginx/html
 
