@@ -1,481 +1,491 @@
 {
-  "data_date": "2026-10-09",
-  "window_start": "2025-10-09",
-  "window_end": "2026-10-09",
+  "data_date": "2026-12-03",
+  "window_start": "2025-12-03",
+  "window_end": "2026-12-03",
   "interactions": {
     "last_12m": {
-      "total": 423860,
-      "downloads": 206581,
-      "views": 183757,
-      "visits": 33522
+      "total": 308663,
+      "downloads": 190223,
+      "views": 87939,
+      "visits": 30501
     },
     "all_time": {
-      "total": 1245813,
-      "downloads": 511080,
-      "views": 581745,
-      "visits": 152988
+      "total": 730735,
+      "downloads": 341396,
+      "views": 230636,
+      "visits": 158703
     }
   },
   "highlights": [
     {
       "id": "dds_projects",
-      "value": 5780,
+      "value": 5928,
       "label": "Data delivery projects",
       "detail": "from 8 units"
     },
     {
       "id": "data_delivered",
-      "value": 3.4,
+      "value": 3.5,
       "unit": "PB",
       "label": "Research data delivered"
     },
     {
       "id": "op_projects",
-      "value": 20559,
+      "value": 21365,
       "label": "Order portal projects"
     },
     {
       "id": "serve_apps",
-      "value": 464,
+      "value": 486,
       "label": "Apps hosted in Serve",
-      "detail": "533 active projects"
+      "detail": "555 active projects"
     },
     {
       "id": "data_stored",
-      "value": 105.4,
+      "value": 108.4,
       "unit": "TB",
       "label": "Data stored"
     }
   ],
-  "countries_all_time": 217,
-  "countries_last_12m": 202,
+  "countries_all_time": 209,
+  "countries_last_12m": 193,
   "repository_countries": 207,
-  "serve_countries": 103,
+  "serve_countries": 105,
   "by_country": [
     {
       "alpha3": "USA",
       "name": "United States of America",
-      "interactions": 678221
+      "interactions": 234812
     },
     {
       "alpha3": "SWE",
       "name": "Sweden",
-      "interactions": 167263
-    },
-    {
-      "alpha3": "GBR",
-      "name": "United Kingdom",
-      "interactions": 40533
-    },
-    {
-      "alpha3": "FRA",
-      "name": "France",
-      "interactions": 35564
-    },
-    {
-      "alpha3": "DEU",
-      "name": "Germany",
-      "interactions": 33875
+      "interactions": 159685
     },
     {
       "alpha3": "CHN",
       "name": "China",
-      "interactions": 31948
+      "interactions": 34937
+    },
+    {
+      "alpha3": "DEU",
+      "name": "Germany",
+      "interactions": 28819
     },
     {
       "alpha3": "BRA",
       "name": "Brazil",
-      "interactions": 24893
-    },
-    {
-      "alpha3": "JPN",
-      "name": "Japan",
-      "interactions": 24158
+      "interactions": 24737
     },
     {
       "alpha3": "IRL",
       "name": "Ireland",
-      "interactions": 18652
+      "interactions": 23112
     },
     {
-      "alpha3": "SGP",
-      "name": "Singapore",
-      "interactions": 12491
+      "alpha3": "GBR",
+      "name": "United Kingdom",
+      "interactions": 19700
+    },
+    {
+      "alpha3": "JPN",
+      "name": "Japan",
+      "interactions": 13412
     },
     {
       "alpha3": "HKG",
       "name": "Hong Kong",
-      "interactions": 11133
-    },
-    {
-      "alpha3": "RUS",
-      "name": "Russia",
-      "interactions": 10975
-    },
-    {
-      "alpha3": "ISR",
-      "name": "Israel",
-      "interactions": 9902
+      "interactions": 11037
     },
     {
       "alpha3": "CAN",
       "name": "Canada",
-      "interactions": 9454
+      "interactions": 9825
     },
     {
-      "alpha3": "NLD",
-      "name": "Netherlands",
-      "interactions": 9425
+      "alpha3": "FRA",
+      "name": "France",
+      "interactions": 9483
+    },
+    {
+      "alpha3": "SGP",
+      "name": "Singapore",
+      "interactions": 9334
     },
     {
       "alpha3": "VNM",
       "name": "Vietnam",
-      "interactions": 9381
+      "interactions": 9289
     },
     {
       "alpha3": "IND",
       "name": "India",
-      "interactions": 8393
-    },
-    {
-      "alpha3": "ESP",
-      "name": "Spain",
-      "interactions": 6618
-    },
-    {
-      "alpha3": "AUS",
-      "name": "Australia",
-      "interactions": 5187
-    },
-    {
-      "alpha3": "ITA",
-      "name": "Italy",
-      "interactions": 3862
-    },
-    {
-      "alpha3": "CHE",
-      "name": "Switzerland",
-      "interactions": 3746
-    },
-    {
-      "alpha3": "FIN",
-      "name": "Finland",
-      "interactions": 3729
-    },
-    {
-      "alpha3": "DNK",
-      "name": "Denmark",
-      "interactions": 3301
+      "interactions": 8589
     },
     {
       "alpha3": "POL",
       "name": "Poland",
-      "interactions": 3256
+      "interactions": 8367
     },
     {
-      "alpha3": "TUR",
-      "name": "Turkey",
-      "interactions": 2596
+      "alpha3": "ESP",
+      "name": "Spain",
+      "interactions": 7688
     },
     {
-      "alpha3": "KOR",
-      "name": "South Korea",
-      "interactions": 2554
+      "alpha3": "RUS",
+      "name": "Russia",
+      "interactions": 7415
     },
     {
-      "alpha3": "ARG",
-      "name": "Argentina",
-      "interactions": 2503
+      "alpha3": "CHE",
+      "name": "Switzerland",
+      "interactions": 6458
     },
     {
-      "alpha3": "NOR",
-      "name": "Norway",
-      "interactions": 2450
+      "alpha3": "NLD",
+      "name": "Netherlands",
+      "interactions": 6089
     },
     {
-      "alpha3": "UKR",
-      "name": "Ukraine",
-      "interactions": 2375
+      "alpha3": "AUS",
+      "name": "Australia",
+      "interactions": 5176
     },
     {
-      "alpha3": "COL",
-      "name": "Colombia",
-      "interactions": 2181
-    },
-    {
-      "alpha3": "AUT",
-      "name": "Austria",
-      "interactions": 1902
-    },
-    {
-      "alpha3": "CZE",
-      "name": "Czechia",
-      "interactions": 1883
-    },
-    {
-      "alpha3": "IDN",
-      "name": "Indonesia",
-      "interactions": 1823
-    },
-    {
-      "alpha3": "LTU",
-      "name": "Lithuania",
-      "interactions": 1768
-    },
-    {
-      "alpha3": "BEL",
-      "name": "Belgium",
-      "interactions": 1755
-    },
-    {
-      "alpha3": "NZL",
-      "name": "New Zealand",
-      "interactions": 1725
-    },
-    {
-      "alpha3": "MEX",
-      "name": "Mexico",
-      "interactions": 1719
-    },
-    {
-      "alpha3": "LVA",
-      "name": "Latvia",
-      "interactions": 1601
+      "alpha3": "ITA",
+      "name": "Italy",
+      "interactions": 3627
     },
     {
       "alpha3": "CHL",
       "name": "Chile",
-      "interactions": 1561
+      "interactions": 3145
     },
     {
-      "alpha3": "TWN",
-      "name": "Taiwan",
-      "interactions": 1552
+      "alpha3": "DNK",
+      "name": "Denmark",
+      "interactions": 2762
+    },
+    {
+      "alpha3": "ARG",
+      "name": "Argentina",
+      "interactions": 2707
+    },
+    {
+      "alpha3": "KOR",
+      "name": "South Korea",
+      "interactions": 2613
+    },
+    {
+      "alpha3": "FIN",
+      "name": "Finland",
+      "interactions": 2548
+    },
+    {
+      "alpha3": "NOR",
+      "name": "Norway",
+      "interactions": 2518
+    },
+    {
+      "alpha3": "UKR",
+      "name": "Ukraine",
+      "interactions": 2364
+    },
+    {
+      "alpha3": "TUR",
+      "name": "Turkey",
+      "interactions": 2106
+    },
+    {
+      "alpha3": "AUT",
+      "name": "Austria",
+      "interactions": 1977
+    },
+    {
+      "alpha3": "CZE",
+      "name": "Czechia",
+      "interactions": 1953
+    },
+    {
+      "alpha3": "MEX",
+      "name": "Mexico",
+      "interactions": 1945
+    },
+    {
+      "alpha3": "BEL",
+      "name": "Belgium",
+      "interactions": 1841
+    },
+    {
+      "alpha3": "IDN",
+      "name": "Indonesia",
+      "interactions": 1737
+    },
+    {
+      "alpha3": "ISR",
+      "name": "Israel",
+      "interactions": 1687
+    },
+    {
+      "alpha3": "NZL",
+      "name": "New Zealand",
+      "interactions": 1677
     },
     {
       "alpha3": "BGD",
       "name": "Bangladesh",
-      "interactions": 1380
+      "interactions": 1658
+    },
+    {
+      "alpha3": "LVA",
+      "name": "Latvia",
+      "interactions": 1524
+    },
+    {
+      "alpha3": "TWN",
+      "name": "Taiwan",
+      "interactions": 1464
     },
     {
       "alpha3": "IRN",
       "name": "Iran",
-      "interactions": 1281
+      "interactions": 1352
+    },
+    {
+      "alpha3": "COL",
+      "name": "Colombia",
+      "interactions": 1346
+    },
+    {
+      "alpha3": "LTU",
+      "name": "Lithuania",
+      "interactions": 1339
     },
     {
       "alpha3": "ROU",
       "name": "Romania",
-      "interactions": 1278
+      "interactions": 1268
     },
     {
       "alpha3": "ZAF",
       "name": "South Africa",
-      "interactions": 1156
-    },
-    {
-      "alpha3": "PRT",
-      "name": "Portugal",
-      "interactions": 1101
+      "interactions": 1212
     },
     {
       "alpha3": "PAK",
       "name": "Pakistan",
-      "interactions": 1035
+      "interactions": 1153
     },
     {
-      "alpha3": "SAU",
-      "name": "Saudi Arabia",
-      "interactions": 1004
-    },
-    {
-      "alpha3": "HRV",
-      "name": "Croatia",
-      "interactions": 960
-    },
-    {
-      "alpha3": "ECU",
-      "name": "Ecuador",
-      "interactions": 879
+      "alpha3": "PRT",
+      "name": "Portugal",
+      "interactions": 1152
     },
     {
       "alpha3": "MYS",
       "name": "Malaysia",
-      "interactions": 849
+      "interactions": 944
+    },
+    {
+      "alpha3": "ECU",
+      "name": "Ecuador",
+      "interactions": 943
+    },
+    {
+      "alpha3": "HRV",
+      "name": "Croatia",
+      "interactions": 927
     },
     {
       "alpha3": "LUX",
       "name": "Luxembourg",
-      "interactions": 843
+      "interactions": 891
     },
     {
-      "alpha3": "IRQ",
-      "name": "Iraq",
-      "interactions": 813
-    },
-    {
-      "alpha3": "THA",
-      "name": "Thailand",
-      "interactions": 794
-    },
-    {
-      "alpha3": "EGY",
-      "name": "Egypt",
-      "interactions": 708
-    },
-    {
-      "alpha3": "GRC",
-      "name": "Greece",
-      "interactions": 698
-    },
-    {
-      "alpha3": "EST",
-      "name": "Estonia",
-      "interactions": 667
+      "alpha3": "SAU",
+      "name": "Saudi Arabia",
+      "interactions": 855
     },
     {
       "alpha3": "MAR",
       "name": "Morocco",
-      "interactions": 660
+      "interactions": 846
+    },
+    {
+      "alpha3": "IRQ",
+      "name": "Iraq",
+      "interactions": 840
+    },
+    {
+      "alpha3": "EST",
+      "name": "Estonia",
+      "interactions": 759
+    },
+    {
+      "alpha3": "EGY",
+      "name": "Egypt",
+      "interactions": 745
+    },
+    {
+      "alpha3": "THA",
+      "name": "Thailand",
+      "interactions": 704
     },
     {
       "alpha3": "ARE",
       "name": "United Arab Emirates",
-      "interactions": 628
-    },
-    {
-      "alpha3": "HUN",
-      "name": "Hungary",
-      "interactions": 625
-    },
-    {
-      "alpha3": "PHL",
-      "name": "Philippines",
-      "interactions": 613
+      "interactions": 654
     },
     {
       "alpha3": "BGR",
       "name": "Bulgaria",
-      "interactions": 530
+      "interactions": 631
     },
     {
-      "alpha3": "KGZ",
-      "name": "Kyrgyzstan",
-      "interactions": 485
-    },
-    {
-      "alpha3": "VEN",
-      "name": "Venezuela",
-      "interactions": 468
+      "alpha3": "PHL",
+      "name": "Philippines",
+      "interactions": 610
     },
     {
       "alpha3": "KEN",
       "name": "Kenya",
-      "interactions": 413
+      "interactions": 541
+    },
+    {
+      "alpha3": "GRC",
+      "name": "Greece",
+      "interactions": 500
+    },
+    {
+      "alpha3": "KGZ",
+      "name": "Kyrgyzstan",
+      "interactions": 492
+    },
+    {
+      "alpha3": "VEN",
+      "name": "Venezuela",
+      "interactions": 477
+    },
+    {
+      "alpha3": "HUN",
+      "name": "Hungary",
+      "interactions": 461
     },
     {
       "alpha3": "PER",
       "name": "Peru",
-      "interactions": 370
+      "interactions": 429
     },
     {
       "alpha3": "JOR",
       "name": "Jordan",
-      "interactions": 360
-    },
-    {
-      "alpha3": "UZB",
-      "name": "Uzbekistan",
-      "interactions": 348
-    },
-    {
-      "alpha3": "KAZ",
-      "name": "Kazakhstan",
-      "interactions": 327
-    },
-    {
-      "alpha3": "TUN",
-      "name": "Tunisia",
-      "interactions": 321
-    },
-    {
-      "alpha3": "SVN",
-      "name": "Slovenia",
-      "interactions": 312
+      "interactions": 385
     },
     {
       "alpha3": "DZA",
       "name": "Algeria",
-      "interactions": 305
+      "interactions": 357
     },
     {
-      "alpha3": "BIH",
-      "name": "Bosnia and Herz.",
-      "interactions": 299
+      "alpha3": "KAZ",
+      "name": "Kazakhstan",
+      "interactions": 355
+    },
+    {
+      "alpha3": "TUN",
+      "name": "Tunisia",
+      "interactions": 355
+    },
+    {
+      "alpha3": "UZB",
+      "name": "Uzbekistan",
+      "interactions": 340
     },
     {
       "alpha3": "URY",
       "name": "Uruguay",
-      "interactions": 298
+      "interactions": 315
+    },
+    {
+      "alpha3": "BIH",
+      "name": "Bosnia and Herz.",
+      "interactions": 309
+    },
+    {
+      "alpha3": "SVN",
+      "name": "Slovenia",
+      "interactions": 308
     },
     {
       "alpha3": "PRY",
       "name": "Paraguay",
-      "interactions": 282
-    },
-    {
-      "alpha3": "NGA",
-      "name": "Nigeria",
-      "interactions": 248
+      "interactions": 306
     },
     {
       "alpha3": "SVK",
       "name": "Slovakia",
-      "interactions": 246
+      "interactions": 281
     },
     {
-      "alpha3": "CYP",
-      "name": "Cyprus",
-      "interactions": 241
-    },
-    {
-      "alpha3": "CRI",
-      "name": "Costa Rica",
-      "interactions": 213
+      "alpha3": "NGA",
+      "name": "Nigeria",
+      "interactions": 276
     },
     {
       "alpha3": "AZE",
       "name": "Azerbaijan",
-      "interactions": 211
+      "interactions": 232
+    },
+    {
+      "alpha3": "CRI",
+      "name": "Costa Rica",
+      "interactions": 222
     },
     {
       "alpha3": "BOL",
       "name": "Bolivia",
-      "interactions": 189
-    },
-    {
-      "alpha3": "ETH",
-      "name": "Ethiopia",
-      "interactions": 187
-    },
-    {
-      "alpha3": "PSE",
-      "name": "Palestine",
-      "interactions": 172
+      "interactions": 209
     },
     {
       "alpha3": "SRB",
       "name": "Serbia",
-      "interactions": 171
+      "interactions": 199
+    },
+    {
+      "alpha3": "ETH",
+      "name": "Ethiopia",
+      "interactions": 197
     },
     {
       "alpha3": "NPL",
       "name": "Nepal",
-      "interactions": 169
+      "interactions": 195
+    },
+    {
+      "alpha3": "OMN",
+      "name": "Oman",
+      "interactions": 183
+    },
+    {
+      "alpha3": "PSE",
+      "name": "Palestine",
+      "interactions": 174
     },
     {
       "alpha3": "MNE",
       "name": "Montenegro",
-      "interactions": 168
+      "interactions": 169
+    },
+    {
+      "alpha3": "CYP",
+      "name": "Cyprus",
+      "interactions": 162
+    },
+    {
+      "alpha3": "ALB",
+      "name": "Albania",
+      "interactions": 156
     },
     {
       "alpha3": "GEO",
@@ -483,114 +493,109 @@
       "interactions": 147
     },
     {
-      "alpha3": "OMN",
-      "name": "Oman",
-      "interactions": 143
-    },
-    {
-      "alpha3": "ALB",
-      "name": "Albania",
+      "alpha3": "DOM",
+      "name": "Dominican Rep.",
       "interactions": 133
     },
     {
       "alpha3": "PAN",
       "name": "Panama",
-      "interactions": 131
+      "interactions": 133
     },
     {
-      "alpha3": "DOM",
-      "name": "Dominican Rep.",
-      "interactions": 123
+      "alpha3": "BLR",
+      "name": "Belarus",
+      "interactions": 132
+    },
+    {
+      "alpha3": "KWT",
+      "name": "Kuwait",
+      "interactions": 122
     },
     {
       "alpha3": "QAT",
       "name": "Qatar",
+      "interactions": 122
+    },
+    {
+      "alpha3": "GTM",
+      "name": "Guatemala",
       "interactions": 121
     },
     {
       "alpha3": "LBN",
       "name": "Lebanon",
-      "interactions": 115
+      "interactions": 121
     },
     {
       "alpha3": "LIE",
       "name": "Liechtenstein",
+      "interactions": 115
+    },
+    {
+      "alpha3": "MDA",
+      "name": "Moldova",
       "interactions": 114
     },
     {
       "alpha3": "TTO",
       "name": "Trinidad and Tobago",
-      "interactions": 112
-    },
-    {
-      "alpha3": "KWT",
-      "name": "Kuwait",
-      "interactions": 107
-    },
-    {
-      "alpha3": "GTM",
-      "name": "Guatemala",
-      "interactions": 106
+      "interactions": 114
     },
     {
       "alpha3": "ARM",
       "name": "Armenia",
-      "interactions": 99
-    },
-    {
-      "alpha3": "BLR",
-      "name": "Belarus",
-      "interactions": 96
+      "interactions": 111
     },
     {
       "alpha3": "JAM",
       "name": "Jamaica",
-      "interactions": 96
+      "interactions": 100
     },
     {
       "alpha3": "LKA",
       "name": "Sri Lanka",
-      "interactions": 95
-    },
-    {
-      "alpha3": "CIV",
-      "name": "Côte d'Ivoire",
-      "interactions": 85
-    },
-    {
-      "alpha3": "HND",
-      "name": "Honduras",
-      "interactions": 85
-    },
-    {
-      "alpha3": "MDA",
-      "name": "Moldova",
-      "interactions": 85
+      "interactions": 99
     },
     {
       "alpha3": "KHM",
       "name": "Cambodia",
-      "interactions": 84
+      "interactions": 95
     },
     {
       "alpha3": "BHR",
       "name": "Bahrain",
-      "interactions": 78
+      "interactions": 89
+    },
+    {
+      "alpha3": "HND",
+      "name": "Honduras",
+      "interactions": 88
     },
     {
       "alpha3": "GHA",
       "name": "Ghana",
-      "interactions": 78
+      "interactions": 80
     },
     {
-      "alpha3": "SEN",
-      "name": "Senegal",
+      "alpha3": "BFA",
+      "name": "Burkina Faso",
       "interactions": 77
+    },
+    {
+      "alpha3": "CIV",
+      "name": "Côte d'Ivoire",
+      "interactions": 76
     },
     {
       "alpha3": "IMN",
       "name": "Isle of Man",
-      "interactions": 75
+      "interactions": 76
+    },
+    {
+      "alpha3": "SEN",
+      "name": "Senegal",
+      "interactions": 76
     },
     {
       "alpha3": "SYC",
@@ -603,14 +608,9 @@
       "interactions": 74
     },
     {
-      "alpha3": "ISL",
-      "name": "Iceland",
-      "interactions": 71
-    },
-    {
-      "alpha3": "BFA",
-      "name": "Burkina Faso",
-      "interactions": 69
+      "alpha3": "AGO",
+      "name": "Angola",
+      "interactions": 65
     },
     {
       "alpha3": "FLK",
@@ -618,19 +618,14 @@
       "interactions": 65
     },
     {
-      "alpha3": "AGO",
-      "name": "Angola",
-      "interactions": 63
-    },
-    {
-      "alpha3": "MKD",
-      "name": "North Macedonia",
-      "interactions": 62
-    },
-    {
       "alpha3": "UGA",
       "name": "Uganda",
-      "interactions": 62
+      "interactions": 65
+    },
+    {
+      "alpha3": "ISL",
+      "name": "Iceland",
+      "interactions": 61
     },
     {
       "alpha3": "GRL",
@@ -640,37 +635,47 @@
     {
       "alpha3": "SLV",
       "name": "El Salvador",
-      "interactions": 59
+      "interactions": 60
     },
     {
-      "alpha3": "PRI",
-      "name": "Puerto Rico",
-      "interactions": 53
+      "alpha3": "MKD",
+      "name": "North Macedonia",
+      "interactions": 59
     },
     {
       "alpha3": "NIC",
       "name": "Nicaragua",
-      "interactions": 51
-    },
-    {
-      "alpha3": "TZA",
-      "name": "Tanzania",
-      "interactions": 51
-    },
-    {
-      "alpha3": "MLT",
-      "name": "Malta",
-      "interactions": 46
+      "interactions": 55
     },
     {
       "alpha3": "COG",
       "name": "Congo",
-      "interactions": 44
+      "interactions": 50
+    },
+    {
+      "alpha3": "TZA",
+      "name": "Tanzania",
+      "interactions": 50
+    },
+    {
+      "alpha3": "MLT",
+      "name": "Malta",
+      "interactions": 49
     },
     {
       "alpha3": "MUS",
       "name": "Mauritius",
-      "interactions": 39
+      "interactions": 44
+    },
+    {
+      "alpha3": "PRI",
+      "name": "Puerto Rico",
+      "interactions": 44
+    },
+    {
+      "alpha3": "SYR",
+      "name": "Syria",
+      "interactions": 41
     },
     {
       "alpha3": "TKM",
@@ -678,29 +683,39 @@
       "interactions": 39
     },
     {
-      "alpha3": "SYR",
-      "name": "Syria",
-      "interactions": 37
-    },
-    {
       "alpha3": "BLZ",
       "name": "Belize",
-      "interactions": 33
+      "interactions": 35
     },
     {
-      "alpha3": "BRB",
-      "name": "Barbados",
-      "interactions": 32
+      "alpha3": "GAB",
+      "name": "Gabon",
+      "interactions": 34
     },
     {
-      "alpha3": "MWI",
-      "name": "Malawi",
-      "interactions": 32
+      "alpha3": "MNG",
+      "name": "Mongolia",
+      "interactions": 34
+    },
+    {
+      "alpha3": "TGO",
+      "name": "Togo",
+      "interactions": 30
     },
     {
       "alpha3": "BHS",
       "name": "Bahamas",
-      "interactions": 28
+      "interactions": 29
+    },
+    {
+      "alpha3": "BRB",
+      "name": "Barbados",
+      "interactions": 29
+    },
+    {
+      "alpha3": "LBY",
+      "name": "Libya",
+      "interactions": 29
     },
     {
       "alpha3": "BWA",
@@ -708,53 +723,43 @@
       "interactions": 28
     },
     {
-      "alpha3": "GAB",
-      "name": "Gabon",
-      "interactions": 28
+      "alpha3": "MLI",
+      "name": "Mali",
+      "interactions": 25
     },
     {
       "alpha3": "MMR",
       "name": "Myanmar",
-      "interactions": 28
-    },
-    {
-      "alpha3": "MNG",
-      "name": "Mongolia",
-      "interactions": 26
-    },
-    {
-      "alpha3": "LBY",
-      "name": "Libya",
-      "interactions": 24
-    },
-    {
-      "alpha3": "MAC",
-      "name": "Macao",
-      "interactions": 24
+      "interactions": 25
     },
     {
       "alpha3": "ZMB",
       "name": "Zambia",
-      "interactions": 21
-    },
-    {
-      "alpha3": "MLI",
-      "name": "Mali",
-      "interactions": 20
-    },
-    {
-      "alpha3": "TGO",
-      "name": "Togo",
-      "interactions": 20
+      "interactions": 23
     },
     {
       "alpha3": "GUY",
       "name": "Guyana",
-      "interactions": 19
+      "interactions": 21
+    },
+    {
+      "alpha3": "MAC",
+      "name": "Macao",
+      "interactions": 21
+    },
+    {
+      "alpha3": "BRN",
+      "name": "Brunei",
+      "interactions": 20
     },
     {
       "alpha3": "CMR",
       "name": "Cameroon",
+      "interactions": 20
+    },
+    {
+      "alpha3": "MOZ",
+      "name": "Mozambique",
       "interactions": 18
     },
     {
@@ -763,24 +768,19 @@
       "interactions": 17
     },
     {
-      "alpha3": "BRN",
-      "name": "Brunei",
-      "interactions": 17
-    },
-    {
       "alpha3": "MCO",
       "name": "Monaco",
       "interactions": 17
     },
     {
-      "alpha3": "MOZ",
-      "name": "Mozambique",
-      "interactions": 17
-    },
-    {
       "alpha3": "ALA",
       "name": "Åland",
-      "interactions": 15
+      "interactions": 16
+    },
+    {
+      "alpha3": "TJK",
+      "name": "Tajikistan",
+      "interactions": 16
     },
     {
       "alpha3": "CUB",
@@ -788,44 +788,59 @@
       "interactions": 15
     },
     {
-      "alpha3": "TJK",
-      "name": "Tajikistan",
-      "interactions": 15
-    },
-    {
       "alpha3": "LAO",
       "name": "Laos",
-      "interactions": 13
+      "interactions": 15
     },
     {
       "alpha3": "MRT",
       "name": "Mauritania",
-      "interactions": 13
+      "interactions": 15
     },
     {
-      "alpha3": "DMA",
-      "name": "Dominica",
-      "interactions": 12
+      "alpha3": "XKX",
+      "name": "Kosovo",
+      "interactions": 14
     },
     {
       "alpha3": "MDG",
       "name": "Madagascar",
-      "interactions": 11
+      "interactions": 13
+    },
+    {
+      "alpha3": "BEN",
+      "name": "Benin",
+      "interactions": 12
     },
     {
       "alpha3": "YEM",
       "name": "Yemen",
-      "interactions": 11
+      "interactions": 12
     },
     {
       "alpha3": "COD",
       "name": "Dem. Rep. Congo",
-      "interactions": 10
+      "interactions": 11
+    },
+    {
+      "alpha3": "DMA",
+      "name": "Dominica",
+      "interactions": 11
     },
     {
       "alpha3": "AND",
       "name": "Andorra",
-      "interactions": 9
+      "interactions": 10
+    },
+    {
+      "alpha3": "CUW",
+      "name": "Curaçao",
+      "interactions": 10
+    },
+    {
+      "alpha3": "RWA",
+      "name": "Rwanda",
+      "interactions": 10
     },
     {
       "alpha3": "LSO",
@@ -833,13 +848,8 @@
       "interactions": 9
     },
     {
-      "alpha3": "RWA",
-      "name": "Rwanda",
-      "interactions": 9
-    },
-    {
-      "alpha3": "BEN",
-      "name": "Benin",
+      "alpha3": "GLP",
+      "name": "Guadeloupe",
       "interactions": 8
     },
     {
@@ -848,53 +858,23 @@
       "interactions": 8
     },
     {
-      "alpha3": "PNG",
-      "name": "Papua New Guinea",
-      "interactions": 8
-    },
-    {
       "alpha3": "SOM",
       "name": "Somalia",
       "interactions": 8
     },
     {
-      "alpha3": "XKX",
-      "name": "Kosovo",
-      "interactions": 8
-    },
-    {
-      "alpha3": "PYF",
-      "name": "French Polynesia",
-      "interactions": 7
-    },
-    {
       "alpha3": "ZWE",
       "name": "Zimbabwe",
-      "interactions": 7
-    },
-    {
-      "alpha3": "CUW",
-      "name": "Curaçao",
-      "interactions": 6
-    },
-    {
-      "alpha3": "GLP",
-      "name": "Guadeloupe",
-      "interactions": 6
-    },
-    {
-      "alpha3": "HTI",
-      "name": "Haiti",
-      "interactions": 6
-    },
-    {
-      "alpha3": "LCA",
-      "name": "Saint Lucia",
-      "interactions": 6
+      "interactions": 8
     },
     {
       "alpha3": "MDV",
       "name": "Maldives",
+      "interactions": 7
+    },
+    {
+      "alpha3": "HTI",
+      "name": "Haiti",
       "interactions": 6
     },
     {
@@ -903,8 +883,13 @@
       "interactions": 6
     },
     {
-      "alpha3": "VGB",
-      "name": "British Virgin Islands",
+      "alpha3": "PNG",
+      "name": "Papua New Guinea",
+      "interactions": 6
+    },
+    {
+      "alpha3": "SUR",
+      "name": "Suriname",
       "interactions": 6
     },
     {
@@ -913,14 +898,19 @@
       "interactions": 5
     },
     {
-      "alpha3": "SUR",
-      "name": "Suriname",
+      "alpha3": "LCA",
+      "name": "Saint Lucia",
       "interactions": 5
     },
     {
-      "alpha3": "ATG",
-      "name": "Antigua and Barbuda",
-      "interactions": 4
+      "alpha3": "MWI",
+      "name": "Malawi",
+      "interactions": 5
+    },
+    {
+      "alpha3": "VGB",
+      "name": "British Virgin Islands",
+      "interactions": 5
     },
     {
       "alpha3": "BTN",
@@ -928,13 +918,13 @@
       "interactions": 4
     },
     {
-      "alpha3": "CPV",
-      "name": "Cabo Verde",
+      "alpha3": "CYM",
+      "name": "Cayman Islands",
       "interactions": 4
     },
     {
-      "alpha3": "CYM",
-      "name": "Cayman Islands",
+      "alpha3": "FJI",
+      "name": "Fiji",
       "interactions": 4
     },
     {
@@ -953,6 +943,16 @@
       "interactions": 4
     },
     {
+      "alpha3": "MTQ",
+      "name": "Martinique",
+      "interactions": 4
+    },
+    {
+      "alpha3": "PYF",
+      "name": "French Polynesia",
+      "interactions": 4
+    },
+    {
       "alpha3": "TLS",
       "name": "Timor-Leste",
       "interactions": 4
@@ -963,8 +963,8 @@
       "interactions": 4
     },
     {
-      "alpha3": "BMU",
-      "name": "Bermuda",
+      "alpha3": "CPV",
+      "name": "Cabo Verde",
       "interactions": 3
     },
     {
@@ -978,18 +978,18 @@
       "interactions": 3
     },
     {
-      "alpha3": "JEY",
-      "name": "Jersey",
-      "interactions": 3
-    },
-    {
       "alpha3": "LBR",
       "name": "Liberia",
       "interactions": 3
     },
     {
-      "alpha3": "MTQ",
-      "name": "Martinique",
+      "alpha3": "SDN",
+      "name": "Sudan",
+      "interactions": 3
+    },
+    {
+      "alpha3": "SWZ",
+      "name": "eSwatini",
       "interactions": 3
     },
     {
@@ -998,18 +998,23 @@
       "interactions": 3
     },
     {
-      "alpha3": "ATA",
-      "name": "Antarctica",
+      "alpha3": "WSM",
+      "name": "Samoa",
+      "interactions": 3
+    },
+    {
+      "alpha3": "ATG",
+      "name": "Antigua and Barbuda",
+      "interactions": 2
+    },
+    {
+      "alpha3": "BMU",
+      "name": "Bermuda",
       "interactions": 2
     },
     {
       "alpha3": "DJI",
       "name": "Djibouti",
-      "interactions": 2
-    },
-    {
-      "alpha3": "FJI",
-      "name": "Fiji",
       "interactions": 2
     },
     {
@@ -1023,18 +1028,8 @@
       "interactions": 2
     },
     {
-      "alpha3": "SDN",
-      "name": "Sudan",
-      "interactions": 2
-    },
-    {
       "alpha3": "SMR",
       "name": "San Marino",
-      "interactions": 2
-    },
-    {
-      "alpha3": "WSM",
-      "name": "Samoa",
       "interactions": 2
     },
     {
@@ -1043,8 +1038,18 @@
       "interactions": 1
     },
     {
+      "alpha3": "ATA",
+      "name": "Antarctica",
+      "interactions": 1
+    },
+    {
       "alpha3": "BDI",
       "name": "Burundi",
+      "interactions": 1
+    },
+    {
+      "alpha3": "BLM",
+      "name": "Saint Barthélemy",
       "interactions": 1
     },
     {
@@ -1058,8 +1063,13 @@
       "interactions": 1
     },
     {
-      "alpha3": "GUM",
-      "name": "Guam",
+      "alpha3": "JEY",
+      "name": "Jersey",
+      "interactions": 1
+    },
+    {
+      "alpha3": "MSR",
+      "name": "Montserrat",
       "interactions": 1
     },
     {
@@ -1070,11 +1080,6 @@
     {
       "alpha3": "STP",
       "name": "São Tomé and Príncipe",
-      "interactions": 1
-    },
-    {
-      "alpha3": "SWZ",
-      "name": "eSwatini",
       "interactions": 1
     },
     {
